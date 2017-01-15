@@ -18,6 +18,7 @@ interface on a node.
 
 Enabling DHCP Client for the Ethernet Alias
 
+````powershell
 
 configuration Example
 {
@@ -38,5 +39,5 @@ configuration Example
         }
     }
 }
-
+````
 

@@ -18,6 +18,7 @@ This resource is used to set a node's connection profile.
 
 Sets the Ethernet adapter to Public and IPv4/6 to Internet Connectivity
 
+````powershell
 configuration Example
 {
     param
@@ -38,5 +39,5 @@ configuration Example
         }
     }
 }
-
+````
 

@@ -19,6 +19,7 @@ This resource is used to control interface-specific DNS client configurations on
 
 This configuration will set a DNS connection-specific suffix on a network interface that is identified by its alias.
 
+````powershell
 Configuration Example
 {
     param
@@ -36,5 +37,5 @@ Configuration Example
         }
     }
 }
-
+````
 

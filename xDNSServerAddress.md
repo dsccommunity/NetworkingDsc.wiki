@@ -18,6 +18,7 @@ This resource is used to control a node's DNS Server address(s).
 
 Configure DNS Server for the Ethernet adapter
 
+````powershell
 configuration Example
 {
     param
@@ -38,5 +39,5 @@ configuration Example
         }
     }
 }
-
+````
 

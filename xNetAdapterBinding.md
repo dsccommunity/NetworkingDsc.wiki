@@ -18,6 +18,7 @@ This resource is used to bind or unbind transport or filters to a network interf
 
 Disabling IPv6 for the Ethernet adapter
 
+````powershell
 
 configuration Example
 {
@@ -38,5 +39,5 @@ configuration Example
         }
     }
 }
-
+````
 

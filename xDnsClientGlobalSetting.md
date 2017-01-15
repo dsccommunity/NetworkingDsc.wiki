@@ -18,6 +18,7 @@ This resource is used to control global DNS client settings for a node.
 
 Configure only contoso.com for the DNS Suffix
 
+````powershell
 configuration Example
 {
     param
@@ -38,5 +39,5 @@ configuration Example
         }
     }
 }
-
+````
 

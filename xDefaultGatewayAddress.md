@@ -18,6 +18,7 @@ an interface on a node.
 
 Removing the default gateway from an interface
 
+````powershell
 Configuration Example
 {
     param
@@ -35,12 +36,13 @@ Configuration Example
         }
     }
 }
-
+````
 
 ***Example 2***
 
 Adding a default gateway to the interface
 
+````powershell
 Configuration Example
 {
     param
@@ -59,5 +61,5 @@ Configuration Example
         }
     }
 }
-
+````
 

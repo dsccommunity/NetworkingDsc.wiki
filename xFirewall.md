@@ -47,6 +47,7 @@ This resource is used to control firewall rules for a node.
 
 Allow notepad to access ports on the Domain and Private Profiles
 
+````powershell
 configuration Example
 {
     param
@@ -76,7 +77,7 @@ configuration Example
         }
     }
  }
-
+````
 
 ***Example 2***
 
@@ -84,6 +85,7 @@ DSC configuration for Firewall
 Note: This configuration sample uses all Firewall rule parameters.
 It is only used to show example usage and should not be created.
 
+````powershell
 configuration Example
 {
     param
@@ -131,12 +133,13 @@ configuration Example
         }
     }
 }
-
+````
 
 ***Example 3***
 
 Adding a firewall to an existing Firewall group 'My Firewall Rule'
 
+````powershell
 
 configuration Example
 {
@@ -167,7 +170,7 @@ configuration Example
         }
     }
  }
-
+````
 
     ***Example 4***
 
@@ -194,5 +197,5 @@ configuration Example
         }
     }
  }
-
+````
 

@@ -19,6 +19,7 @@ conjunction with disabling DHCP to set static IP addresses.
 
 Disabling DHCP and adding a static IP Address for IPv6
 
+````powershell
 configuration Example
 {
     param
@@ -46,5 +47,5 @@ configuration Example
         }
     }
 }
-
+````
 

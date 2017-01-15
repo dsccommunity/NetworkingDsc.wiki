@@ -16,6 +16,7 @@ This resource is used to enable or disable the NetBios on a network interface.
 
 Disable NetBios on Adapter
 
+````powershell
 configuration Example
 {
     param
@@ -34,5 +35,5 @@ configuration Example
         }
     }
 }
-
+````
 

@@ -19,6 +19,7 @@ This resource is used to setup network teams on a node.
 
 Creates the Host Team with the NIC1 and NIC1 Interfaces
 
+````powershell
 configuration Example
 {
     param
@@ -40,12 +41,13 @@ configuration Example
         }
     }
  }
-
+````
 
 ***Example 2***
 
 Removes the NIC Team for the listed interfacess.
 
+````powershell
 configuration Example
 {
     param
@@ -65,5 +67,5 @@ configuration Example
         }
     }
  }
-
+````
 
