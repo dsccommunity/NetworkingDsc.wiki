@@ -1,0 +1,64 @@
+﻿**Parameters**
+
+| Parameter | Attribute | DataType | Description | Allowed Values |
+| --- | --- | --- | --- | --- |
+| **Name** | Key | String | Specifies the name of network adapter for which RDMA needs to be configured. | |
+| **Enabled** | Write | Boolean | Specifies whether RDMA is enabled or disabled. | |
+
+# Description
+
+This resource is used to enable or disable RDMA on a network adapter.
+
+**Examples**
+
+
+***Example 1***
+
+This configuration disables RDMA setting on the network adapter.
+
+
+configuration Example
+{
+    param
+    (
+        [string[]] $NodeName = 'localhost'
+    )
+
+    Import-DSCResource -ModuleName xNetworking
+
+    Node $NodeName
+    {
+        xNetAdapterRDMA SMBAdapter1
+        {
+            Name = 'SMB1_1'
+            Enabled = $false
+        }
+    }
+ }
+
+
+***Example 2***
+
+This configuration enables RDMA setting on the network adapter.
+
+
+configuration Example
+{
+    param
+    (
+        [string[]] $NodeName = 'localhost'
+    )
+
+    Import-DSCResource -ModuleName xNetworking
+
+    Node $NodeName
+    {
+        xNetAdapterRDMA SMBAdapter1
+        {
+            Name = 'SMB1_1'
+            Enabled = $true
+        }
+    }
+ }
+
+

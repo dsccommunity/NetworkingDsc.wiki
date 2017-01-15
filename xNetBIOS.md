@@ -1,0 +1,38 @@
+﻿**Parameters**
+
+| Parameter | Attribute | DataType | Description | Allowed Values |
+| --- | --- | --- | --- | --- |
+| **InterfaceAlias** | Key | String | Specifies the alias of a network interface. | |
+| **Setting** | Required | String | Default - Use NetBios settings from the DHCP server. If static IP, Enable NetBIOS. | Default, Enable, Disable|
+
+# Description
+
+This resource is used to enable or disable the NetBios on a network interface.
+
+**Examples**
+
+
+***Example 1***
+
+Disable NetBios on Adapter
+
+configuration Example
+{
+    param
+    (
+        [string[]] $NodeName = 'localhost'
+    )
+
+    Import-DscResource -ModuleName xNetworking
+
+    node $NodeName 
+    {
+        xNetBIOS DisableNetBIOS 
+        {
+            InterfaceAlias = 'Ethernet'
+            Setting        = 'Disable'
+        }
+    }
+}
+
+
