@@ -1,30 +1,31 @@
-﻿**Parameters**
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | Specifies the name of the network team to create. | |
-| **TeamMembers** | Required | String | Specifies the network interfaces that should be a part of the network team. This is a comma-separated list. | |
-| **TeamingMode** | Write | String | Specifies the teaming mode configuration. | SwitchIndependent, LACP, Static|
-| **LoadBalancingAlgorithm** | Write | String | Specifies the load balancing algorithm for the network team. | Dynamic, HyperVPort, IPAddresses, MacAddresses, TransportPorts|
-| **Ensure** | Write | String | Specifies if the network team should be created or deleted. | Present, Absent|
+| **Name** | Key | String | Specifies the name of the network team to create. ||
+| **TeamMembers** | Required | String[] | Specifies the network interfaces that should be a part of the network team. This is a comma-separated list. ||
+| **TeamingMode** | Write | String | Specifies the teaming mode configuration. |SwitchIndependent, LACP, Static|
+| **LoadBalancingAlgorithm** | Write | String | Specifies the load balancing algorithm for the network team. |Dynamic, HyperVPort, IPAddresses, MacAddresses, TransportPorts|
+| **Ensure** | Write | String | Specifies if the network team should be created or deleted. |Present, Absent|
 
-# Description
+## Description
 
 This resource is used to setup network teams on a node.
 
-**Examples**
+## Examples
 
+### Example 1
 
-***Example 1***
-
-Creates the Host Team with the NIC1 and NIC1 Interfaces
+Creates the Host Team with the NIC1 and NIC2 Interfaces
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]]$NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -40,19 +41,21 @@ configuration Example
             Ensure = 'Present'
         }
     }
- }
+}
 ````
 
-***Example 2***
+### Example 2
 
 Removes the NIC Team for the listed interfacess.
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -66,6 +69,6 @@ configuration Example
             TeamMembers = 'NIC1','NIC2','NIC3'
         }
     }
- }
+}
 ````
 
