@@ -1,58 +1,59 @@
-﻿**Parameters**
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | Name of the Firewall Rule | |
-| **DisplayName** | Write | String | Localized, user-facing name of the Firewall Rule being created | |
-| **Group** | Write | string | Name of the Firewall Group where we want to put the Firewall Rule | |
-| **Ensure** | Write | String | Ensure the presence/absence of the resource | Present,  Absent|
-| **Enabled** | Write | string | Enable or disable the supplied configuration | True,  False|
-| **Action** | Write | String | Allow or Block the supplied configuration | NotConfigured,  Allow,  Block|
-| **Profile** | Write | String | Specifies one or more profiles to which the rule is assigned | |
-| **Direction** | Write | String | Direction of the connection | Inbound, Outbound|
-| **RemotePort** | Write | String | Specific Port used for filter. Specified by port number, range, or keyword | |
-| **LocalPort** | Write | String | Local Port used for the filter | |
-| **Protocol** | Write | String | Specific Protocol for filter. Specified by name, number, or range | |
-| **Description** | Write | String | Documentation for the Rule. | |
-| **Program** | Write | String | Path and file name of the program for which the rule is applied | |
-| **Service** | Write | String | Specifies the short name of a Windows service to which the firewall rule applies | |
-| **Authentication** | Write | String | Specifies that authentication is required on firewall rules | NotRequired,  Required,  NoEncap|
-| **Encryption** | Write | String | Specifies that encryption in authentication is required on firewall rules | NotRequired,  Required,  Dynamic|
-| **InterfaceAlias** | Write | String | Specifies the alias of the interface that applies to the traffic | |
-| **InterfaceType** | Write | String | Specifies that only network connections made through the indicated interface types are subject to the requirements of this rule | Any,  Wired,  Wireless,  RemoteAccess|
-| **LocalAddress** | Write | String | Specifies that network packets with matching IP addresses match this rule | |
-| **LocalUser** | Write | String | Specifies the principals to which network traffic this firewall rule applies | |
-| **Package** | Write | String | Specifies the Windows Store application to which the firewall rule applies | |
-| **Platform** | Write | String | Specifies which version of Windows the associated rule applies | |
-| **RemoteAddress** | Write | String | Specifies that network packets with matching IP addresses match this rule | |
-| **RemoteMachine** | Write | String | Specifies that matching IPsec rules of the indicated computer accounts are created | |
-| **RemoteUser** | Write | String | Specifies that matching IPsec rules of the indicated user accounts are created | |
-| **DynamicTransport** | Write | String | Specifies a dynamic transport | Any, ProximityApps, ProximitySharing, WifiDirectPrinting, WifiDirectDisplay, WifiDirectDevices|
-| **EdgeTraversalPolicy** | Write | String | Specifies that matching firewall rules of the indicated edge traversal policy are created | Block, Allow, DeferToUser, DeferToApp|
-| **IcmpType** | Write | String | Specifies the ICMP type codes | |
-| **LocalOnlyMapping** | Write | Boolean | Indicates that matching firewall rules of the indicated value are created | |
-| **LooseSourceMapping** | Write | Boolean | Indicates that matching firewall rules of the indicated value are created | |
-| **OverrideBlockRules** | Write | Boolean | Indicates that matching network traffic that would otherwise be blocked are allowed | |
-| **Owner** | Write | String | Specifies that matching firewall rules of the indicated owner are created | |
-| **DisplayGroup** | Read | string | The current value of the Display Group of the Firewall Rule | |
+| **Name** | Key | String | Name of the Firewall Rule ||
+| **DisplayName** | Write | String | Localized, user-facing name of the Firewall Rule being created ||
+| **Group** | Write | string | Name of the Firewall Group where we want to put the Firewall Rule ||
+| **Ensure** | Write | String | Ensure the presence/absence of the resource |Present,  Absent|
+| **Enabled** | Write | string | Enable or disable the supplied configuration |True,  False|
+| **Action** | Write | String | Allow or Block the supplied configuration |NotConfigured,  Allow,  Block|
+| **Profile** | Write | String[] | Specifies one or more profiles to which the rule is assigned ||
+| **Direction** | Write | String | Direction of the connection |Inbound, Outbound|
+| **RemotePort** | Write | String[] | Specific Port used for filter. Specified by port number, range, or keyword ||
+| **LocalPort** | Write | String[] | Local Port used for the filter ||
+| **Protocol** | Write | String | Specific Protocol for filter. Specified by name, number, or range ||
+| **Description** | Write | String | Documentation for the Rule. ||
+| **Program** | Write | String | Path and file name of the program for which the rule is applied ||
+| **Service** | Write | String | Specifies the short name of a Windows service to which the firewall rule applies ||
+| **Authentication** | Write | String | Specifies that authentication is required on firewall rules |NotRequired,  Required,  NoEncap|
+| **Encryption** | Write | String | Specifies that encryption in authentication is required on firewall rules |NotRequired,  Required,  Dynamic|
+| **InterfaceAlias** | Write | String[] | Specifies the alias of the interface that applies to the traffic ||
+| **InterfaceType** | Write | String | Specifies that only network connections made through the indicated interface types are subject to the requirements of this rule |Any,  Wired,  Wireless,  RemoteAccess|
+| **LocalAddress** | Write | String[] | Specifies that network packets with matching IP addresses match this rule ||
+| **LocalUser** | Write | String | Specifies the principals to which network traffic this firewall rule applies ||
+| **Package** | Write | String | Specifies the Windows Store application to which the firewall rule applies ||
+| **Platform** | Write | String[] | Specifies which version of Windows the associated rule applies ||
+| **RemoteAddress** | Write | String[] | Specifies that network packets with matching IP addresses match this rule ||
+| **RemoteMachine** | Write | String | Specifies that matching IPsec rules of the indicated computer accounts are created ||
+| **RemoteUser** | Write | String | Specifies that matching IPsec rules of the indicated user accounts are created ||
+| **DynamicTransport** | Write | String | Specifies a dynamic transport |Any, ProximityApps, ProximitySharing, WifiDirectPrinting, WifiDirectDisplay, WifiDirectDevices|
+| **EdgeTraversalPolicy** | Write | String | Specifies that matching firewall rules of the indicated edge traversal policy are created |Block, Allow, DeferToUser, DeferToApp|
+| **IcmpType** | Write | String[] | Specifies the ICMP type codes ||
+| **LocalOnlyMapping** | Write | Boolean | Indicates that matching firewall rules of the indicated value are created ||
+| **LooseSourceMapping** | Write | Boolean | Indicates that matching firewall rules of the indicated value are created ||
+| **OverrideBlockRules** | Write | Boolean | Indicates that matching network traffic that would otherwise be blocked are allowed ||
+| **Owner** | Write | String | Specifies that matching firewall rules of the indicated owner are created ||
+| **DisplayGroup** | Read | string | The current value of the Display Group of the Firewall Rule ||
 
-# Description
+## Description
 
 This resource is used to control firewall rules for a node.
 
-**Examples**
+## Examples
 
-
-***Example 1***
+### Example 1
 
 Allow notepad to access ports on the Domain and Private Profiles
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -79,18 +80,20 @@ configuration Example
  }
 ````
 
-***Example 2***
+### Example 2
 
 DSC configuration for Firewall
 Note: This configuration sample uses all Firewall rule parameters.
 It is only used to show example usage and should not be created.
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -135,17 +138,18 @@ configuration Example
 }
 ````
 
-***Example 3***
+### Example 3
 
 Adding a firewall to an existing Firewall group 'My Firewall Rule'
 
 ````powershell
-
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -169,20 +173,22 @@ configuration Example
             Profile               = ('Domain', 'Private')
         }
     }
- }
+}
 ````
 
-    ***Example 4***
+### Example 4
 
-    DSC configuration that enables the built-in Firewall Rule
-    'World Wide Web Services (HTTP Traffic-In)'
+DSC configuration that enables the built-in Firewall Rule
+'World Wide Web Services (HTTP Traffic-In)'
 
-
-configuration Example
+````powershell
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -196,6 +202,6 @@ configuration Example
             Enabled               = 'True'
         }
     }
- }
+}
 ````
 
