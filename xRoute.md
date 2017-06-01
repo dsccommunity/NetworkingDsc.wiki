@@ -1,33 +1,34 @@
-﻿**Parameters**
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | Specifies the alias of a network interface. | |
-| **AddressFamily** | Key | string | Specifies the IP address family. | IPv4,  IPv6|
-| **DestinationPrefix** | Key | String | Specifies a destination prefix of an IP route. A destination prefix consists of an IP address prefix and a prefix length, separated by a slash (/). | |
-| **NextHop** | Key | String | Specifies the next hop for the IP route. | |
-| **Ensure** | Write | String | Specifies whether the route should exist. | Present, Absent|
-| **RouteMetric** | Write | Uint16 | Specifies an integer route metric for an IP route. | |
-| **Publish** | Write | String | Specifies the publish setting of an IP route. | No, Yes, Age|
-| **PreferredLifetime** | Write | Real64 | Specifies a preferred lifetime in seconds of an IP route. | |
+| **InterfaceAlias** | Key | string | Specifies the alias of a network interface. ||
+| **AddressFamily** | Key | string | Specifies the IP address family. |IPv4,  IPv6|
+| **DestinationPrefix** | Key | String | Specifies a destination prefix of an IP route. A destination prefix consists of an IP address prefix and a prefix length, separated by a slash (/). ||
+| **NextHop** | Key | String | Specifies the next hop for the IP route. ||
+| **Ensure** | Write | String | Specifies whether the route should exist. |Present, Absent|
+| **RouteMetric** | Write | Uint16 | Specifies an integer route metric for an IP route. ||
+| **Publish** | Write | String | Specifies the publish setting of an IP route. |No, Yes, Age|
+| **PreferredLifetime** | Write | Real64 | Specifies a preferred lifetime in seconds of an IP route. ||
 
-# Description
+## Description
 
 This resource is used to control static routes on an interface for a node.
 
-**Examples**
+## Examples
 
-
-***Example 1***
+### Example 1
 
 Add a net route to the Ethernet interface
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DSCResource -ModuleName xNetworking
@@ -44,6 +45,6 @@ configuration Example
             RouteMetric = 200
         }
     }
- }
+}
 ````
 
