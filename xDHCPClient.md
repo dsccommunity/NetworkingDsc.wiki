@@ -1,30 +1,30 @@
-﻿**Parameters**
+
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | The desired state of the DHCP Client. | |
-| **AddressFamily** | Key | string | Alias of the network interface for which the DNS server address is set. | IPv4,  IPv6|
-| **State** | Required | string | IP address family. | Enabled,  Disabled|
+| **InterfaceAlias** | Key | string | Alias of the network interface for which the DHCP Client is set. ||
+| **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
+| **State** | Required | string | The desired state of the DHCP Client. |Enabled,  Disabled|
 
-# Description
+## Description
 
 The resource is responsible for creating and managing DHCP Clients for a network
 interface on a node.
 
-**Examples**
+## Examples
 
-
-***Example 1***
+### Example 1
 
 Enabling DHCP Client for the Ethernet Alias
 
 ````powershell
-
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[] ]$NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DscResource -Module xNetworking
