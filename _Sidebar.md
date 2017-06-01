@@ -11,6 +11,7 @@
 - [xHostsFile](xHostsFile)
 - [xIPAddress](xIPAddress)
 - [xNetAdapterBinding](xNetAdapterBinding)
+- [xNetAdapterLSO](xNetAdapterLSO)
 - [xNetAdapaterRDMA](xNetAdapaterRDMA)
 - [xNetBIOS](xNetBIOS)
 - [xNetConnectionProfile](xNetConnectionProfile)
