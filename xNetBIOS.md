@@ -1,27 +1,28 @@
-﻿**Parameters**
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | String | Specifies the alias of a network interface. | |
-| **Setting** | Required | String | Default - Use NetBios settings from the DHCP server. If static IP, Enable NetBIOS. | Default, Enable, Disable|
+| **InterfaceAlias** | Key | String | Specifies the alias of a network interface. ||
+| **Setting** | Required | String | Default - Use NetBios settings from the DHCP server. If static IP, Enable NetBIOS. |Default, Enable, Disable|
 
-# Description
+## Description
 
 This resource is used to enable or disable the NetBios on a network interface.
 
-**Examples**
+## Examples
 
-
-***Example 1***
+### Example 1
 
 Disable NetBios on Adapter
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DscResource -ModuleName xNetworking
