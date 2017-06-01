@@ -35,6 +35,7 @@ DSC resoures available:
 - [xHostsFile](xHostsFile)
 - [xIPAddress](xIPAddress)
 - [xNetAdapterBinding](xNetAdapterBinding)
+- [xNetAdapterLSO](xNetAdapterLSO)
 - [xNetAdapterName](xNetAdapterName)
 - [xNetAdapterRDMA](xNetAdapterRDMA)
 - [xNetBIOS](xNetBIOS)
