@@ -1,30 +1,31 @@
-﻿**Parameters**
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IPAddress** | Key | string | The desired IP address. | |
-| **InterfaceAlias** | Key | string | Alias of the network interface for which the IP address should be set. | |
-| **PrefixLength** | Write | uint32 | The prefix length of the IP Address. | |
-| **AddressFamily** | Write | string | IP address family. | IPv4,  IPv6|
+| **IPAddress** | Key | string | The desired IP address. ||
+| **InterfaceAlias** | Key | string | Alias of the network interface for which the IP address should be set. ||
+| **PrefixLength** | Write | uint32 | The prefix length of the IP Address. ||
+| **AddressFamily** | Write | string | IP address family. |IPv4,  IPv6|
 
-# Description
+## Description
 
 This resource is used to control a node's IP address. This can be used in
 conjunction with disabling DHCP to set static IP addresses.
 
-**Examples**
+## Examples
 
-
-***Example 1***
+### Example 1
 
 Disabling DHCP and adding a static IP Address for IPv6
 
 ````powershell
-configuration Example
+Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DscResource -Module xNetworking
