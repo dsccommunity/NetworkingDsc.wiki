@@ -1,20 +1,19 @@
-﻿**Parameters**
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | Alias of the network interface for which the default gateway address is set. | |
-| **AddressFamily** | Key | string | IP address family. | IPv4,  IPv6|
-| **Address** | Write | string | The desired default gateway address - if not provided default gateway will be removed. | |
+| **InterfaceAlias** | Key | string | Alias of the network interface for which the default gateway address is set. ||
+| **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
+| **Address** | Write | string | The desired default gateway address - if not provided default gateway will be removed. ||
 
-# Description
+## Description
 
 The resource is responsible for creating and managing the Default Gateway for
 an interface on a node.
 
-**Examples**
+## Examples
 
-
-***Example 1***
+### Example 1
 
 Removing the default gateway from an interface
 
@@ -23,7 +22,9 @@ Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DscResource -Module xNetworking
@@ -38,7 +39,7 @@ Configuration Example
 }
 ````
 
-***Example 2***
+### Example 2
 
 Adding a default gateway to the interface
 
@@ -47,7 +48,9 @@ Configuration Example
 {
     param
     (
-        [string[]] $NodeName = 'localhost'
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
     )
 
     Import-DscResource -Module xNetworking
