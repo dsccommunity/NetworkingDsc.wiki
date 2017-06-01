@@ -41,3 +41,4 @@ DSC resoures available:
 - [xNetworkTeam](xNetworkTeam)
 - [xNetworkTeamInterface](xNetworkTeamInterface)
 - [xRoute](xRoute)
+- [xNetAdapterName](xNetAdapterName)
