@@ -12,7 +12,7 @@
 - [xIPAddress](xIPAddress)
 - [xNetAdapterBinding](xNetAdapterBinding)
 - [xNetAdapterLSO](xNetAdapterLSO)
-- [xNetAdapaterRDMA](xNetAdapaterRDMA)
+- [xNetAdapterRDMA](xNetAdapterRDMA)
 - [xNetBIOS](xNetBIOS)
 - [xNetConnectionProfile](xNetConnectionProfile)
 - [xNetworkTeam](xNetworkTeam)
