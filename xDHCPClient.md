@@ -1,4 +1,6 @@
+﻿# xDHCPClient
 
+## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
@@ -15,7 +17,7 @@ interface on a node.
 
 ### Example 1
 
-Enabling DHCP Client for the Ethernet Alias
+Enabling DHCP for the IP Address and DNS on the adapter with alias 'Ethernet'.
 
 ````powershell
 Configuration Example
@@ -34,6 +36,12 @@ Configuration Example
         xDhcpClient EnableDhcpClient
         {
             State          = 'Enabled'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+        }
+
+        xDnsServerAddress EnableDhcpDNS
+        {
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'
         }

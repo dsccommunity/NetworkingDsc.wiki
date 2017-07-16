@@ -1,11 +1,13 @@
+﻿# xDNSServerAddress
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **InterfaceAlias** | Key | string | Alias of the network interface for which the DNS server address is set. ||
 | **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
-| **Address** | Required | string[] | The desired DNS Server address(es). ||
-| **Validate** | Write | boolean | Requires that the DNS Server addresses be validated if they are updated. It will cause the resouce to throw a 'A general error occurred that is not covered by a more specific error code.' error if set to True and specified DNS Servers are not accessible. ||
+| **Address** | Write | string[] | The desired DNS Server address(es). Exclude to enable DHCP. ||
+| **Validate** | Write | boolean | Requires that the DNS Server addresses be validated if they are updated. It will cause the resource to throw a 'A general error occurred that is not covered by a more specific error code.' error if set to True and specified DNS Servers are not accessible. ||
 
 ## Description
 
@@ -67,6 +69,41 @@ Configuration Example
             AddressFamily  = 'IPv4'
             Validate       = $true
         }
+    }
+}
+````
+
+### Example 3
+
+Enabling DHCP for the IP Address and DNS on the adapter with alias 'Ethernet'.
+
+````powershell
+Configuration Example
+{
+    param
+    (
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
+    )
+
+    Import-DscResource -Module xNetworking
+
+    Node $NodeName
+    {
+        xDhcpClient EnableDhcpClient
+        {
+            State          = 'Enabled'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+        }
+
+        xDnsServerAddress EnableDhcpDNS
+        {
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+        }
+        
     }
 }
 ````

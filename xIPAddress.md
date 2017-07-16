@@ -1,11 +1,12 @@
+﻿# xIPAddress
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IPAddress** | Key | string | The desired IP address. ||
+| **IPAddress** | Write | string[] | The desired IP address, optionally including prefix length using CIDR notation. ||
 | **InterfaceAlias** | Key | string | Alias of the network interface for which the IP address should be set. ||
-| **PrefixLength** | Write | uint32 | The prefix length of the IP Address. ||
-| **AddressFamily** | Write | string | IP address family. |IPv4,  IPv6|
+| **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
 
 ## Description
 
@@ -16,7 +17,54 @@ conjunction with disabling DHCP to set static IP addresses.
 
 ### Example 1
 
-Disabling DHCP and adding a static IP Address for IPv6
+Disabling DHCP and adding a static IP Address for IPv6 and IPv4
+
+````powershell
+Configuration Example
+{
+    param
+    (
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
+    )
+
+    Import-DscResource -Module xNetworking
+
+    Node $NodeName
+    {
+        xDhcpClient DisabledDhcpClient
+        {
+            State          = 'Disabled'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv6'
+        }
+
+        # If no prefix is supplied IPv6 will default to /64.
+        xIPAddress NewIPv6Address
+        {
+            IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482/64'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPV6'
+        }
+
+        # If no prefix is supplied then IPv4 will default to class based:
+        #  Class A - /8
+        #  Class B - /16
+        #  Class C - /24
+        xIPAddress NewIPv4Address
+        {
+            IPAddress      = '192.168.10.5'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPV4'
+        }
+    }
+}
+````
+
+### Example 2
+
+Disabling DHCP and adding multiple static IP Addresses for IPv6
 
 ````powershell
 Configuration Example
@@ -41,9 +89,8 @@ Configuration Example
 
         xIPAddress NewIPAddress
         {
-            IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482'
+            IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482/64','2001:4598:210:7:6d71:a102:ebe8:f483/64'
             InterfaceAlias = 'Ethernet'
-            PrefixLength   = 24
             AddressFamily  = 'IPV6'
         }
     }
