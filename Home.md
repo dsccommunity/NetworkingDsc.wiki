@@ -20,7 +20,7 @@ run the following command:
     Find-Module -Name xNetworking -Repository PSGallery | Install-Module
 
 To confirm installation, run the below command and ensure you see the xNetworking
-DSC resoures available:
+DSC resources available:
 
     Get-DscResource -Module xNetworking
 
