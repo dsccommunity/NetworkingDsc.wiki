@@ -18,6 +18,7 @@ conjunction with disabling DHCP to set static IP addresses.
 ### Example 1
 
 Disabling DHCP and adding a static IP Address for IPv6 and IPv4
+using default prefix lengths for the matching address classes
 
 ````powershell
 Configuration Example
@@ -43,7 +44,7 @@ Configuration Example
         # If no prefix is supplied IPv6 will default to /64.
         xIPAddress NewIPv6Address
         {
-            IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482/64'
+            IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPV6'
         }
@@ -64,7 +65,7 @@ Configuration Example
 
 ### Example 2
 
-Disabling DHCP and adding multiple static IP Addresses for IPv6
+Disabling DHCP and adding multiple static IP Addresses for IPv4 and IPv6
 
 ````powershell
 Configuration Example
@@ -87,11 +88,61 @@ Configuration Example
             AddressFamily  = 'IPv6'
         }
 
-        xIPAddress NewIPAddress
+        xIPAddress NewIPv6Address
         {
             IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482/64','2001:4598:210:7:6d71:a102:ebe8:f483/64'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPV6'
+        }
+
+        xIPAddress NewIPv4Address
+        {
+            IPAddress      = '192.168.10.5/24','192.168.10.6/24'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPV4'
+        }
+    }
+}
+````
+
+### Example 3
+
+Disabling DHCP and adding a static IP Address for IPv6 and IPv4
+using specified prefixes in CIDR notation.
+
+````powershell
+Configuration Example
+{
+    param
+    (
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
+    )
+
+    Import-DscResource -Module xNetworking
+
+    Node $NodeName
+    {
+        xDhcpClient DisabledDhcpClient
+        {
+            State          = 'Disabled'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv6'
+        }
+
+        xIPAddress NewIPv6Address
+        {
+            IPAddress      = '2001:4898:200:7:6c71:a102:ebd8:f482/64'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPV6'
+        }
+
+        xIPAddress NewIPv4Address
+        {
+            IPAddress      = '192.168.10.5/24'
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPV4'
         }
     }
 }

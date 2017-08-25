@@ -32,6 +32,7 @@ DSC resources available:
 - [xDnsConnectionSuffix](xDnsConnectionSuffix)
 - [xDNSServerAddress](xDNSServerAddress)
 - [xFirewall](xFirewall)
+- [xFirewallProfile](xFirewallProfile)
 - [xHostsFile](xHostsFile)
 - [xIPAddress](xIPAddress)
 - [xNetAdapterBinding](xNetAdapterBinding)
