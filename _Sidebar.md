@@ -1,4 +1,4 @@
-### xNetworking Module
+# xNetworking Module
 
 - [Home](Home)
 - [Setting up Gulp for tests](Running-Gulp-based-tests)
@@ -8,6 +8,7 @@
 - [xDnsConnectionSuffix](xDnsConnectionSuffix)
 - [xDNSServerAddress](xDNSServerAddress)
 - [xFirewall](xFirewall)
+- [xFirewallProfile](xFirewallProfile)
 - [xHostsFile](xHostsFile)
 - [xIPAddress](xIPAddress)
 - [xNetAdapterBinding](xNetAdapterBinding)
