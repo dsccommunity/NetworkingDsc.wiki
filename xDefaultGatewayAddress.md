@@ -17,7 +17,8 @@ an interface on a node.
 
 ### Example 1
 
-Removing the default gateway from an interface
+Remove the IPv4 default gateway from the network interface
+'Ethernet'.
 
 ````powershell
 Configuration Example
@@ -43,7 +44,9 @@ Configuration Example
 
 ### Example 2
 
-Adding a default gateway to the interface
+Set the IPv4 default gateway of the network interface 'Ethernet'
+to '192.168.1.1'.
+
 
 ````powershell
 Configuration Example
@@ -62,7 +65,7 @@ Configuration Example
         {
             Address        = '192.168.1.1'
             InterfaceAlias = 'Ethernet'
-            AddressFamily  = 'IPv6'
+            AddressFamily  = 'IPv4'
         }
     }
 }
