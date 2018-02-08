@@ -12,6 +12,7 @@
 - [xHostsFile](xHostsFile)
 - [xIPAddress](xIPAddress)
 - [xIPAddressOption](xIPAddressOption)
+- [xNetAdapterAdvancedProperty](xNetAdapterAdvancedProperty)
 - [xNetAdapterBinding](xNetAdapterBinding)
 - [xNetAdapterLso](xNetAdapterLso)
 - [xNetAdapterName](xNetAdapterName)
