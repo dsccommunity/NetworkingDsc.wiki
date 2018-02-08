@@ -54,3 +54,4 @@ Get-DscResource -Module xNetworking
 - [xRoute](xRoute)
 - [xWeakHostSend](xWeakHostSend)
 - [xWeakHostReceive](xWeakHostReceive)
+- [xWINSSetting](xWINSSetting)

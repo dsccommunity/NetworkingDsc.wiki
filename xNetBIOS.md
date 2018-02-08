@@ -5,7 +5,7 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **InterfaceAlias** | Key | String | Specifies the alias of a network interface. ||
-| **Setting** | Required | String | Default - Use NetBios settings from the DHCP server. If static IP, Enable NetBIOS. |Default, Enable, Disable|
+| **Setting** | Required | String | Specifies if NetBIOS should be enabled or disabled or obtained from the DHCP server (Default). If static IP, Enable NetBIOS. |Default, Enable, Disable|
 
 ## Description
 

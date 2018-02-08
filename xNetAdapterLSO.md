@@ -10,7 +10,8 @@
 
 ## Description
 
-This resource is used to enable or disable LSO for specific protocols on a network adapter.
+This resource is used to enable or disable LSO for specific protocols on a
+network adapter.
 
 ## Examples
 
@@ -24,7 +25,7 @@ Configuration Example
     param
     (
         [Parameter()]
-        [System.String[]] 
+        [System.String[]]
         $NodeName = 'localhost'
     )
 
@@ -34,9 +35,9 @@ Configuration Example
     {
         xNetAdapterLso DisableLsoIPv6
         {
-            Name = 'Ethernet'
+            Name     = 'Ethernet'
             Protocol = 'IPv6'
-            State = $false
+            State    = $false
         }
     }
 }
@@ -52,7 +53,7 @@ Configuration Example
     param
     (
         [Parameter()]
-        [System.String[]] 
+        [System.String[]]
         $NodeName = 'localhost'
     )
 
@@ -62,9 +63,9 @@ Configuration Example
     {
         xNetAdapterLso DisableLsoIPv4
         {
-            Name = 'Ethernet'
+            Name     = 'Ethernet'
             Protocol = 'IPv4'
-            State = $false
+            State    = $false
         }
     }
 }
