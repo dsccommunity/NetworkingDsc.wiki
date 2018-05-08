@@ -1,4 +1,4 @@
-﻿# xNetAdapterRsc
+﻿# NetAdapterRsc
 
 ## Parameters
 
@@ -26,15 +26,15 @@ Configuration Example
     param
     (
         [Parameter()]
-        [System.String[]] 
+        [System.String[]]
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterRsc DisableRscIPv6
+        NetAdapterRsc DisableRscIPv6
         {
             Name = 'Ethernet'
             Protocol = 'IPv6'
@@ -54,15 +54,15 @@ Configuration Example
     param
     (
         [Parameter()]
-        [System.String[]] 
+        [System.String[]]
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterRsc DisableRscIPv4
+        NetAdapterRsc DisableRscIPv4
         {
             Name = 'Ethernet'
             Protocol = 'IPv4'
@@ -82,15 +82,15 @@ Configuration Example
     param
     (
         [Parameter()]
-        [System.String[]] 
+        [System.String[]]
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterRsc DisableRscIPv4
+        NetAdapterRsc DisableRscIPv4
         {
             Name = 'Ethernet'
             Protocol = 'All'

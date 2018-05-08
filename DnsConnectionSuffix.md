@@ -1,4 +1,4 @@
-﻿# xDnsConnectionSuffix
+﻿# DnsConnectionSuffix
 
 ## Parameters
 
@@ -30,10 +30,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
+
     Node $NodeName
     {
-        xDnsConnectionSuffix DnsConnectionSuffix
+        DnsConnectionSuffix DnsConnectionSuffix
         {
             InterfaceAlias           = 'Ethernet'
             ConnectionSpecificSuffix = 'contoso.com'

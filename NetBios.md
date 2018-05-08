@@ -1,4 +1,4 @@
-﻿# xNetBIOS
+﻿# NetBios
 
 ## Parameters
 
@@ -27,11 +27,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -ModuleName xNetworking
+    Import-DscResource -ModuleName NetworkingDsc
 
-    node $NodeName 
+    node $NodeName
     {
-        xNetBIOS DisableNetBIOS 
+        NetBios DisableNetBios
         {
             InterfaceAlias = 'Ethernet'
             Setting        = 'Disable'

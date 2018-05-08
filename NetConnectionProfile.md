@@ -1,4 +1,4 @@
-﻿# xNetConnectionProfile
+﻿# NetConnectionProfile
 
 ## Parameters
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xNetConnectionProfile Example
+        NetConnectionProfile Example
         {
             InterfaceAlias   = 'Ethernet'
             NetworkCategory  = 'Public'
@@ -59,11 +59,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xNetConnectionProfile Example
+        NetConnectionProfile Example
         {
             InterfaceAlias   = 'Ethernet'
             NetworkCategory  = 'Private'

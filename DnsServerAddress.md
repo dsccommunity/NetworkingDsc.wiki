@@ -1,4 +1,4 @@
-﻿# xDNSServerAddress
+﻿# DnsServerAddress
 
 ## Parameters
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xDnsServerAddress DnsServerAddress
+        DnsServerAddress DnsServerAddress
         {
             Address        = '127.0.0.1'
             InterfaceAlias = 'Ethernet'
@@ -58,11 +58,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xDnsServerAddress DnsServerAddress
+        DnsServerAddress DnsServerAddress
         {
             Address        = '10.0.0.2','10.0.0.40'
             InterfaceAlias = 'Ethernet'
@@ -87,18 +87,18 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xDhcpClient EnableDhcpClient
+        DhcpClient EnableDhcpClient
         {
             State          = 'Enabled'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'
         }
 
-        xDnsServerAddress EnableDhcpDNS
+        DnsServerAddress EnableDhcpDNS
         {
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'

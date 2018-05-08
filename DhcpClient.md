@@ -1,4 +1,4 @@
-﻿# xDHCPClient
+﻿# DhcpClient
 
 ## Parameters
 
@@ -29,18 +29,18 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xDhcpClient EnableDhcpClient
+        DhcpClient EnableDhcpClient
         {
             State          = 'Enabled'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'
         }
 
-        xDnsServerAddress EnableDhcpDNS
+        DnsServerAddress EnableDhcpDNS
         {
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'

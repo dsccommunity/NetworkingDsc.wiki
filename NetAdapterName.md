@@ -1,4 +1,4 @@
-﻿# xNetAdapterName
+﻿# NetAdapterName
 
 ## Parameters
 
@@ -37,43 +37,43 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterName RenameNetAdapterCluster
+        NetAdapterName RenameNetAdapterCluster
         {
             NewName    = 'Cluster'
             MacAddress = '9C-D2-1E-61-B5-DA'
         }
 
-        xDhcpClient EnableDhcpClientCluster
+        DhcpClient EnableDhcpClientCluster
         {
             State          = 'Enabled'
             InterfaceAlias = 'Cluster'
             AddressFamily  = 'IPv4'
         }
 
-        xNetAdapterName RenameNetAdapterManagement
+        NetAdapterName RenameNetAdapterManagement
         {
             NewName    = 'Management'
             MacAddress = '9C-D2-1E-61-B5-DB'
         }
 
-        xDhcpClient EnableDhcpClientManagement
+        DhcpClient EnableDhcpClientManagement
         {
             State          = 'Enabled'
             InterfaceAlias = 'Management'
             AddressFamily  = 'IPv4'
         }
 
-        xNetAdapterName RenameNetAdapterSMB
+        NetAdapterName RenameNetAdapterSMB
         {
             NewName    = 'SMB'
             MacAddress = '9C-D2-1E-61-B5-DC'
         }
 
-        xDhcpClient EnableDhcpClientSMB
+        DhcpClient EnableDhcpClientSMB
         {
             State          = 'Enabled'
             InterfaceAlias = 'SMB'
@@ -99,46 +99,46 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterName RenameNetAdapterCluster
+        NetAdapterName RenameNetAdapterCluster
         {
             NewName           = 'Cluster'
             DriverDescription = 'Hyper-V Virtual Ethernet Adapter'
             InterfaceNumber   = 1
         }
 
-        xDhcpClient EnableDhcpClientCluster
+        DhcpClient EnableDhcpClientCluster
         {
             State          = 'Enabled'
             InterfaceAlias = 'Cluster'
             AddressFamily  = 'IPv4'
         }
 
-        xNetAdapterName RenameNetAdapterManagement
+        NetAdapterName RenameNetAdapterManagement
         {
             NewName           = 'Management'
             DriverDescription = 'Hyper-V Virtual Ethernet Adapter'
             InterfaceNumber   = 2
         }
 
-        xDhcpClient EnableDhcpClientManagement
+        DhcpClient EnableDhcpClientManagement
         {
             State          = 'Enabled'
             InterfaceAlias = 'Management'
             AddressFamily  = 'IPv4'
         }
 
-        xNetAdapterName RenameNetAdapterSMB
+        NetAdapterName RenameNetAdapterSMB
         {
             NewName           = 'SMB'
             DriverDescription = 'Hyper-V Virtual Ethernet Adapter'
             InterfaceNumber   = 3
         }
 
-        xDhcpClient EnableDhcpClientSMB
+        DhcpClient EnableDhcpClientSMB
         {
             State          = 'Enabled'
             InterfaceAlias = 'SMB'

@@ -1,4 +1,4 @@
-﻿# xProxySettings
+﻿# ProxySettings
 
 ## Parameters
 
@@ -35,11 +35,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xProxySettings AutoConfigurationProxy
+        ProxySettings AutoConfigurationProxy
         {
             IsSingleInstance        = 'Yes'
             Ensure                  = 'Present'
@@ -66,11 +66,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xProxySettings AutoConfigurationProxy
+        ProxySettings AutoConfigurationProxy
         {
             IsSingleInstance        = 'Yes'
             Ensure                  = 'Present'
@@ -100,11 +100,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xProxySettings ManualProxy
+        ProxySettings ManualProxy
         {
             IsSingleInstance        = 'Yes'
             Ensure                  = 'Present'

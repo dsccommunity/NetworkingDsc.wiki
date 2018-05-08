@@ -1,4 +1,4 @@
-﻿# xNetAdapterRDMA
+﻿# NetAdapterRdma
 
 ## Parameters
 
@@ -27,11 +27,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterRDMA SMBAdapter1
+        NetAdapterRdma SMBAdapter1
         {
             Name = 'SMB1_1'
             Enabled = $false
@@ -54,11 +54,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterRDMA SMBAdapter1
+        NetAdapterRdma SMBAdapter1
         {
             Name = 'SMB1_1'
             Enabled = $true

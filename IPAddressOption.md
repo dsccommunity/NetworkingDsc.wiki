@@ -1,4 +1,4 @@
-﻿# xIPAddressOption
+﻿# IPAddressOption
 
 ## Parameters
 
@@ -32,11 +32,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xIPAddressOption SetSkipAsSource
+        IPAddressOption SetSkipAsSource
         {
             IPAddress    = '192.168.10.5'
             SkipAsSource = $true

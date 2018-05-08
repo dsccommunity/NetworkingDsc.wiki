@@ -1,4 +1,4 @@
-﻿# xFirewall
+﻿# Firewall
 
 ## Parameters
 
@@ -58,11 +58,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xFirewall Firewall
+        Firewall Firewall
         {
             Name                  = 'NotePadFirewallRule'
             DisplayName           = 'Firewall Rule for Notepad.exe'
@@ -98,11 +98,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xFirewall Firewall
+        Firewall Firewall
         {
             Name                  = 'NotePadFirewallRule'
             DisplayName           = 'Firewall Rule for Notepad.exe'
@@ -154,18 +154,18 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xFirewall Firewall
+        Firewall Firewall
         {
             Name                  = 'MyFirewallRule'
             DisplayName           = 'My Firewall Rule'
             Group                 = 'My Firewall Rule Group'
         }
 
-        xFirewall Firewall1
+        Firewall Firewall1
         {
             Name                  = 'MyFirewallRule1'
             DisplayName           = 'My Firewall Rule'
@@ -193,11 +193,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xFirewall Firewall
+        Firewall Firewall
         {
             Name                  = 'IIS-WebServerRole-HTTP-In-TCP'
             Ensure                = 'Present'

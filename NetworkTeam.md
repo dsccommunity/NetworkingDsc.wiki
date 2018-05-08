@@ -1,4 +1,4 @@
-﻿# xNetworkTeam
+﻿# NetworkTeam
 
 ## Parameters
 
@@ -8,7 +8,7 @@
 | **TeamMembers** | Required | String[] | Specifies the network interfaces that should be a part of the network team. This is a comma-separated list. ||
 | **TeamingMode** | Write | String | Specifies the teaming mode configuration. |SwitchIndependent, LACP, Static|
 | **LoadBalancingAlgorithm** | Write | String | Specifies the load balancing algorithm for the network team. |Dynamic, HyperVPort, IPAddresses, MacAddresses, TransportPorts|
-| **Ensure** | Write | String | Specifies if the network team should be created or deleted. |Present, Absent|
+| **Ensure** | Write | String | Specifies if the network team should be created or deleted. Defaults to 'Present'. |Present, Absent|
 
 ## Description
 
@@ -31,11 +31,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetworkTeam HostTeam
+        NetworkTeam HostTeam
         {
             Name                   = 'HostTeam'
             TeamingMode            = 'SwitchIndependent'
@@ -61,11 +61,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetworkTeam HostTeam
+        NetworkTeam HostTeam
         {
             Name        = 'HostTeam'
             Ensure      = 'Absent'

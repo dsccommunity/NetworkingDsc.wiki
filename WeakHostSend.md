@@ -1,4 +1,4 @@
-﻿# xWeakHostSend
+﻿# WeakHostSend
 
 ## Parameters
 
@@ -28,11 +28,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xWeakHostSend DisableWeakHostSending
+        WeakHostSend DisableWeakHostSending
         {
             State          = 'Disabled'
             InterfaceAlias = 'Ethernet'

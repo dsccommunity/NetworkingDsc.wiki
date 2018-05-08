@@ -1,4 +1,4 @@
-﻿# xWINSSetting
+﻿# WinsSetting
 
 ## Parameters
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xWinsSetting ConfigureWinsSettings
+        WinsSetting ConfigureWinsSettings
         {
             IsSingleInstance = 'Yes'
             EnableLMHOSTS    = $false

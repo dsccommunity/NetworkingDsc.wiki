@@ -1,4 +1,4 @@
-﻿# xNetworkTeamInterface
+﻿# NetworkTeamInterface
 
 ## Parameters
 
@@ -6,8 +6,8 @@
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Specifies the name of the network team interface to create. ||
 | **TeamName** | Required | String | Specifies the name of the network team on which this particular interface should exist. ||
-| **VlanID** | Write | Uint32 | Specifies VlanID to be set on network team interface. ||
-| **Ensure** | Write | String | Specifies if the network team interface should be created or deleted. |Present, Absent|
+| **VlanId** | Write | Uint32 | Specifies VLAN ID to be set on network team interface. ||
+| **Ensure** | Write | String | Specifies if the network team interface should be created or deleted. Defaults to 'Present'. |Present, Absent|
 
 ## Description
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetworkTeam HostTeam
+        NetworkTeam HostTeam
         {
             Name = 'HostTeam'
             TeamingMode = 'SwitchIndependent'
@@ -41,14 +41,14 @@ Configuration Example
             TeamMembers = 'NIC1','NIC2'
             Ensure = 'Present'
         }
-        
-        xNetworkTeamInterface NewInterface
+
+        NetworkTeamInterface NewInterface
         {
             Name = 'NewInterface'
             TeamName = 'HostTeam'
             VlanID = 100
             Ensure = 'Present'
-            DependsOn = '[xNetworkTeam]HostTeam'
+            DependsOn = '[NetworkTeam]HostTeam'
         }
     }
 }
@@ -68,11 +68,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetworkTeam HostTeam
+        NetworkTeam HostTeam
         {
           Name = 'HostTeam'
           TeamingMode = 'SwitchIndependent'
@@ -80,13 +80,13 @@ Configuration Example
           TeamMembers = 'NIC1','NIC2'
           Ensure = 'Present'
         }
-        
-        xNetworkTeamInterface NewInterface
+
+        NetworkTeamInterface NewInterface
         {
             Name = 'NewInterface'
             TeamName = 'HostTeam'
             Ensure = 'Absent'
-            DependsOn = '[xNetworkTeam]HostTeam'
+            DependsOn = '[NetworkTeam]HostTeam'
         }
     }
 }

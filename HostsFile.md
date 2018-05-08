@@ -1,4 +1,4 @@
-﻿# xHostsFile
+﻿# HostsFile
 
 ## Parameters
 
@@ -28,11 +28,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xHostsFile HostEntry
+        HostsFile HostEntry
         {
             HostName  = 'Host01'
             IPAddress = '192.168.0.1'
@@ -56,11 +56,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xHostsFile HostEntry
+        HostsFile HostEntry
         {
             HostName  = 'Host01'
             IPAddress = '192.168.0.1'

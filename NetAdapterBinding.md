@@ -1,4 +1,4 @@
-﻿# xNetAdapterBinding
+﻿# NetAdapterBinding
 
 ## Parameters
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterBinding DisableIPv6
+        NetAdapterBinding DisableIPv6
         {
             InterfaceAlias = 'Ethernet'
             ComponentId    = 'ms_tcpip6'

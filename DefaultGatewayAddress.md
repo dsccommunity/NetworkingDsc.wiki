@@ -1,4 +1,4 @@
-﻿# xDefaultGatewayAddress
+﻿# DefaultGatewayAddress
 
 ## Parameters
 
@@ -30,10 +30,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
+
     Node $NodeName
     {
-        xDefaultGatewayAddress RemoveDefaultGateway
+        DefaultGatewayAddress RemoveDefaultGateway
         {
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'
@@ -58,10 +59,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
+
     Node $NodeName
     {
-        xDefaultGatewayAddress SetDefaultGateway
+        DefaultGatewayAddress SetDefaultGateway
         {
             Address        = '192.168.1.1'
             InterfaceAlias = 'Ethernet'

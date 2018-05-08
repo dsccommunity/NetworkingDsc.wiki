@@ -1,4 +1,4 @@
-﻿# xFirewallProfile
+﻿# FirewallProfile
 
 ## Parameters
 
@@ -44,11 +44,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xFirewallProfile FirewallProfilePrivate
+        FirewallProfile FirewallProfilePrivate
         {
             Name = 'Private'
             Enabled = 'True'

@@ -1,4 +1,4 @@
-﻿# xDnsClientGlobalSetting
+﻿# DnsClientGlobalSetting
 
 ## Parameters
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DscResource -Module xNetworking
+    Import-DscResource -Module NetworkingDsc
 
     Node $NodeName
     {
-        xDnsClientGlobalSetting AddDNSSuffix
+        DnsClientGlobalSetting AddDNSSuffix
         {
             IsSingleInstance = 'Yes'
             SuffixSearchList = 'contoso.com'

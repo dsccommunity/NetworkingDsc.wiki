@@ -1,4 +1,4 @@
-﻿# xNetAdapterRss
+﻿# NetAdapterRss
 
 ## Parameters
 
@@ -25,15 +25,15 @@ Configuration Example
     param
     (
         [Parameter()]
-        [System.String[]] 
+        [System.String[]]
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterRss EnableRss
+        NetAdapterRss EnableRss
         {
             Name = 'Ethernet'
             Enabled = $True

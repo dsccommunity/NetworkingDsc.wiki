@@ -1,4 +1,4 @@
-﻿# xNetAdapterLso
+﻿# NetAdapterLso
 
 ## Parameters
 
@@ -29,11 +29,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterLso DisableLsoIPv6
+        NetAdapterLso DisableLsoIPv6
         {
             Name     = 'Ethernet'
             Protocol = 'IPv6'
@@ -57,11 +57,11 @@ Configuration Example
         $NodeName = 'localhost'
     )
 
-    Import-DSCResource -ModuleName xNetworking
+    Import-DSCResource -ModuleName NetworkingDsc
 
     Node $NodeName
     {
-        xNetAdapterLso DisableLsoIPv4
+        NetAdapterLso DisableLsoIPv4
         {
             Name     = 'Ethernet'
             Protocol = 'IPv4'
