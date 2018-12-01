@@ -1,4 +1,4 @@
-﻿# WeakHostReceive
+# WeakHostReceive
 
 ## Parameters
 
@@ -18,7 +18,7 @@ This resource is used to control the weak host receive setting on an interface f
 
 Disabling tbe weak host receive setting for the network adapter with alias 'Ethernet'.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -40,5 +40,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

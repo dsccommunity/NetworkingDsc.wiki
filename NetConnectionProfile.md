@@ -1,4 +1,4 @@
-﻿# NetConnectionProfile
+# NetConnectionProfile
 
 ## Parameters
 
@@ -19,7 +19,7 @@ This resource is used to set a node's connection profile.
 
 Sets the Ethernet adapter to Public and IPv4/6 to Internet Connectivity
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -42,14 +42,14 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 Sets the Ethernet adapter to Private but does not change
 IPv4 or IPv6 connectivity
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -70,5 +70,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

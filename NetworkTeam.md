@@ -1,4 +1,4 @@
-﻿# NetworkTeam
+# NetworkTeam
 
 ## Parameters
 
@@ -20,8 +20,9 @@ This resource is used to setup network teams on a node.
 
 Creates the switch independent Network Team 'HostTeam' using the NIC1
 and NIC2 interfaces. It sets the load balacing algorithm to 'HyperVPort'.
+The config will then wait for the 'HostTeam' to achieve the 'Up' status.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -43,15 +44,21 @@ Configuration Example
             TeamMembers            = 'NIC1', 'NIC2'
             Ensure                 = 'Present'
         }
+
+        WaitForNetworkTeam WaitForHostTeam
+        {
+            Name      = 'HostTeam'
+            DependsOn = '[NetworkTeam]HostTeam'
+        }
     }
 }
-````
+```
 
 ### Example 2
 
 Removes the NIC Team 'HostTeam' from the interfaces NIC1, NIC2 and NIC3.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -73,5 +80,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

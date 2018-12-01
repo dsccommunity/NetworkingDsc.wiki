@@ -1,4 +1,4 @@
-﻿# NetAdapterBinding
+# NetAdapterBinding
 
 ## Parameters
 
@@ -19,7 +19,7 @@ This resource is used to bind or unbind transport or filters to a network interf
 
 Disabling IPv6 for the Ethernet adapter
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -41,5 +41,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

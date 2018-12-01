@@ -1,4 +1,4 @@
-﻿# DhcpClient
+# DhcpClient
 
 ## Parameters
 
@@ -19,7 +19,7 @@ interface on a node.
 
 Enabling DHCP for the IP Address and DNS on the adapter with alias 'Ethernet'.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -47,5 +47,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

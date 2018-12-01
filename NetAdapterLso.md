@@ -1,4 +1,4 @@
-﻿# NetAdapterLso
+# NetAdapterLso
 
 ## Parameters
 
@@ -19,7 +19,7 @@ network adapter.
 
 This configuration disables LSO for IPv6 on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -41,13 +41,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 This configuration disables LSO for IPv4 on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -69,5 +69,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

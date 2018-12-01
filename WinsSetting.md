@@ -1,4 +1,4 @@
-﻿# WinsSetting
+# WinsSetting
 
 ## Parameters
 
@@ -19,7 +19,7 @@ LMHOSTS lookups and enable or disable DNS for name resolution over WINS.
 
 Disable LMHOSTS lookup and disable using DNS for WINS name resolution.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -41,5 +41,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

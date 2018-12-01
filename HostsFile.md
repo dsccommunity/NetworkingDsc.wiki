@@ -1,4 +1,4 @@
-﻿# HostsFile
+# HostsFile
 
 ## Parameters
 
@@ -18,7 +18,7 @@ This resource is used to control entries on a the host file for a node.
 
 Add a new host to the host file
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -40,13 +40,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 Remove a host from the hosts file
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -68,5 +68,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

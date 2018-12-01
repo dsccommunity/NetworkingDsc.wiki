@@ -1,4 +1,4 @@
-﻿# DnsServerAddress
+# DnsServerAddress
 
 ## Parameters
 
@@ -19,7 +19,7 @@ This resource is used to control a node's DNS Server address(s).
 
 Configure DNS Server for the Ethernet adapter
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -42,13 +42,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 Configure primary and secondary DNS Server addresses on the Ethernet adapter
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -71,13 +71,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 3
 
 Enabling DHCP for the IP Address and DNS on the adapter with alias 'Ethernet'.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -106,5 +106,5 @@ Configuration Example
 
     }
 }
-````
+```
 

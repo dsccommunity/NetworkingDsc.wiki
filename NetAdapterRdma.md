@@ -1,4 +1,4 @@
-﻿# NetAdapterRdma
+# NetAdapterRdma
 
 ## Parameters
 
@@ -17,7 +17,7 @@ This resource is used to enable or disable RDMA on a network adapter.
 
 This configuration disables RDMA setting on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -38,13 +38,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 This configuration enables RDMA setting on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -65,5 +65,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

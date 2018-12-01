@@ -1,4 +1,4 @@
-﻿# NetAdapterRsc
+# NetAdapterRsc
 
 ## Parameters
 
@@ -20,7 +20,7 @@ This resource is used to enable or disable RSC (Recv Segment Coalescing) for spe
 
 This configuration disables RSC for IPv6 on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -42,13 +42,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 This configuration disables RSC for IPv4 on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -70,13 +70,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 3
 
 This configuration disables RSC on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -98,5 +98,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

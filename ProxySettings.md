@@ -1,4 +1,4 @@
-﻿# ProxySettings
+# ProxySettings
 
 ## Parameters
 
@@ -25,7 +25,7 @@ The resource is used to configure internet proxy settings for a computer.
 
 Sets the computer to automatically detect the proxy settings.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -49,14 +49,14 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 Sets the computer to use an automatic WPAD configuration script that will
 be downloaded from the URL 'http://wpad.contoso.com/wpad.dat'.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -81,7 +81,7 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 3
 
@@ -90,7 +90,7 @@ with the address 'proxy.contoso.com' on port 8888. Traffic to addresses
 starting with 'web1' or 'web2' or any local addresses will not be sent
 to the proxy.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -117,5 +117,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

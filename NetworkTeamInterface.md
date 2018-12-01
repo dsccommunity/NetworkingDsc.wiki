@@ -1,4 +1,4 @@
-﻿# NetworkTeamInterface
+# NetworkTeamInterface
 
 ## Parameters
 
@@ -19,7 +19,7 @@ This resource is used to add network interfaces to a network team.
 
 Add New Network Team Interface
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -52,13 +52,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 Remove a Network Team Interface
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -90,5 +90,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

@@ -1,4 +1,4 @@
-﻿# NetAdapterAdvancedProperty
+# NetAdapterAdvancedProperty
 
 ## Parameters
 
@@ -20,7 +20,7 @@ Please check the supported registry values before creating a configuration.
 
 This configuration changes the JumboPacket Size.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -42,5 +42,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

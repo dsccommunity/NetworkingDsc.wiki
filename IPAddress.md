@@ -1,4 +1,4 @@
-﻿# IPAddress
+# IPAddress
 
 ## Parameters
 
@@ -20,7 +20,7 @@ conjunction with disabling DHCP to set static IP addresses.
 Disabling DHCP and adding a static IP Address for IPv6 and IPv4
 using default prefix lengths for the matching address classes
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -61,13 +61,13 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
 Disabling DHCP and adding multiple static IP Addresses for IPv4 and IPv6
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -103,14 +103,14 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 3
 
 Disabling DHCP and adding a static IP Address for IPv6 and IPv4
 using specified prefixes in CIDR notation.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -146,5 +146,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

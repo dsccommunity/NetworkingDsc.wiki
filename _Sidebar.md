@@ -21,6 +21,7 @@
 - [NetAdapterRss](NetAdapterRss)
 - [NetBIOS](NetBIOS)
 - [NetConnectionProfile](NetConnectionProfile)
+- [NetIPInterface](NetIPInterface)
 - [NetworkTeam](NetworkTeam)
 - [NetworkTeamInterface](NetworkTeamInterface)
 - [ProxySettings](ProxySettings)

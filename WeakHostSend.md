@@ -1,4 +1,4 @@
-﻿# WeakHostSend
+# WeakHostSend
 
 ## Parameters
 
@@ -18,7 +18,7 @@ This resource is used to control the weak host send setting on an interface for 
 
 Disabling tbe weak host send setting for the network adapter with alias 'Ethernet'.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -40,5 +40,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

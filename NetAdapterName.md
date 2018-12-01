@@ -1,4 +1,4 @@
-﻿# NetAdapterName
+# NetAdapterName
 
 ## Parameters
 
@@ -27,7 +27,7 @@ This resource is used to rename a network interface that matches the search para
 Rename three network adapters identified by MAC addresses to
 Cluster, Management and SMB and then enable DHCP on them.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -81,7 +81,7 @@ Configuration Example
         }
     }
 }
-````
+```
 
 ### Example 2
 
@@ -89,7 +89,7 @@ Rename the first three network adapters with Driver Description matching
 'Hyper-V Virtual Ethernet Adapter' in consequtive order to Cluster, Management
 and SMB and then enable DHCP on them.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -146,5 +146,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

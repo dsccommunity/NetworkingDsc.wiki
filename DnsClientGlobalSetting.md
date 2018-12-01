@@ -1,4 +1,4 @@
-﻿# DnsClientGlobalSetting
+# DnsClientGlobalSetting
 
 ## Parameters
 
@@ -19,7 +19,7 @@ This resource is used to control global DNS client settings for a node.
 
 Configure only contoso.com for the DNS Suffix
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -42,5 +42,34 @@ Configuration Example
         }
     }
 }
-````
+```
+
+### Example 2
+
+Configure fabrikam.com and fourthcoffee.com for the DNS SuffixSearchList
+
+```powershell
+Configuration Example
+{
+    param
+    (
+        [Parameter()]
+        [System.String[]]
+        $NodeName = 'localhost'
+    )
+
+    Import-DscResource -Module NetworkingDsc
+
+    Node $NodeName
+    {
+        DnsClientGlobalSetting AddMultipleDNSSuffix
+        {
+            IsSingleInstance = 'Yes'
+            SuffixSearchList = ('fabrikam.com', 'fourthcoffee.com')
+            UseDevolution    = $true
+            DevolutionLevel  = 0
+        }
+    }
+}
+```
 

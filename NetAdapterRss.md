@@ -1,4 +1,4 @@
-﻿# NetAdapterRss
+# NetAdapterRss
 
 ## Parameters
 
@@ -19,7 +19,7 @@ Not all adapters support RSS so there may be no option for this and it will thro
 
 This configuration disables RSS on the network adapter.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -40,5 +40,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

@@ -1,4 +1,4 @@
-﻿# Route
+# Route
 
 ## Parameters
 
@@ -23,7 +23,7 @@ This resource is used to control static routes on an interface for a node.
 
 Add a net route to the Ethernet interface
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -48,5 +48,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

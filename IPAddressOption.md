@@ -1,4 +1,4 @@
-﻿# IPAddressOption
+# IPAddressOption
 
 ## Parameters
 
@@ -22,7 +22,7 @@ this resource it allows the options of a single IP address to be set.
 
 Change the SkipAsSource option for a single IP address.
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -43,5 +43,5 @@ Configuration Example
         }
     }
 }
-````
+```
 

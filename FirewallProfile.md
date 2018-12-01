@@ -34,7 +34,7 @@ Advanced Security profiles.
 
 Configure the Private Firewall Profile
 
-````powershell
+```powershell
 Configuration Example
 {
     param
@@ -66,5 +66,5 @@ Configuration Example
         }
     }
 }
-````
+```
 
