@@ -1,4 +1,4 @@
-# NetAdapterRss
+﻿# NetAdapterRss
 
 ## Parameters
 
@@ -20,18 +20,11 @@ Not all adapters support RSS so there may be no option for this and it will thro
 This configuration disables RSS on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterRss_EnableRss_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterRss EnableRss
         {

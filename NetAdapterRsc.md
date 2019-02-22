@@ -1,4 +1,4 @@
-# NetAdapterRsc
+﻿# NetAdapterRsc
 
 ## Parameters
 
@@ -21,18 +21,11 @@ This resource is used to enable or disable RSC (Recv Segment Coalescing) for spe
 This configuration disables RSC for IPv6 on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterRsc_DisableRscIPv6_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterRsc DisableRscIPv6
         {
@@ -49,18 +42,11 @@ Configuration Example
 This configuration disables RSC for IPv4 on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterRsc_DisableRscIPv4_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterRsc DisableRscIPv4
         {
@@ -77,20 +63,13 @@ Configuration Example
 This configuration disables RSC on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterRsc_DisableRscAll_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        NetAdapterRsc DisableRscIPv4
+        NetAdapterRsc DisableRscAll
         {
             Name = 'Ethernet'
             Protocol = 'All'

@@ -1,4 +1,4 @@
-# Firewall
+﻿# Firewall
 
 ## Parameters
 
@@ -46,23 +46,16 @@ This resource is used to control firewall rules for a node.
 
 ### Example 1
 
-Allow notepad to access ports on the Domain and Private Profiles
+Allow notepad to access ports on the Domain and Private Profiles.
 
 ```powershell
-Configuration Example
+Configuration Firewall_AddFirewallRule_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        Firewall Firewall
+        Firewall AddFirewallRule
         {
             Name                  = 'NotePadFirewallRule'
             DisplayName           = 'Firewall Rule for Notepad.exe'
@@ -84,25 +77,18 @@ Configuration Example
 
 ### Example 2
 
-DSC configuration for Firewall
+Configure a network firewall rule using all parameters.
 Note: This configuration sample uses all Firewall rule parameters.
 It is only used to show example usage and should not be created.
 
 ```powershell
-Configuration Example
+Configuration Firewall_AddFirewallRule_AllParameters_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        Firewall Firewall
+        Firewall AddFirewallRuleAllParameters
         {
             Name                  = 'NotePadFirewallRule'
             DisplayName           = 'Firewall Rule for Notepad.exe'
@@ -142,23 +128,16 @@ Configuration Example
 
 ### Example 3
 
-Adding a firewall to an existing Firewall group 'My Firewall Rule'
+Adding a firewall to an existing Firewall group 'My Firewall Rule'.
 
 ```powershell
-Configuration Example
+Configuration Firewall_AddFirewallRuleToExistingGroup_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        Firewall Firewall
+        Firewall AddFirewallRuleToExistingGroup
         {
             Name                  = 'MyFirewallRule'
             DisplayName           = 'My Firewall Rule'
@@ -181,23 +160,16 @@ Configuration Example
 ### Example 4
 
 DSC configuration that enables the built-in Firewall Rule
-'World Wide Web Services (HTTP Traffic-In)'
+'World Wide Web Services (HTTP Traffic-In)'.
 
 ```powershell
-Configuration Example
+Configuration Firewall_EnableBuiltInFirewallRule_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        Firewall Firewall
+        Firewall EnableBuiltInFirewallRule
         {
             Name                  = 'IIS-WebServerRole-HTTP-In-TCP'
             Ensure                = 'Present'

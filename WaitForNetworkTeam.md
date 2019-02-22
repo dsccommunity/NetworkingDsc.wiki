@@ -1,4 +1,4 @@
-# WaitForNetworkTeam
+﻿# WaitForNetworkTeam
 
 ## Parameters
 
@@ -21,20 +21,13 @@ and NIC2 interfaces. It sets the load balacing algorithm to 'HyperVPort'.
 The config will then wait for the 'HostTeam' to achieve the 'Up' status.
 
 ```powershell
-Configuration Example
+Configuration WaitForNetworkTeam_AddNetworkTeam_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        NetworkTeam HostTeam
+        NetworkTeam AddNetworkTeam
         {
             Name                   = 'HostTeam'
             TeamingMode            = 'SwitchIndependent'
@@ -46,7 +39,7 @@ Configuration Example
         WaitForNetworkTeam WaitForHostTeam
         {
             Name      = 'HostTeam'
-            DependsOn = '[NetworkTeam]HostTeam'
+            DependsOn = '[NetworkTeam]AddNetworkTeam'
         }
     }
 }

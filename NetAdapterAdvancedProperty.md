@@ -1,4 +1,4 @@
-# NetAdapterAdvancedProperty
+﻿# NetAdapterAdvancedProperty
 
 ## Parameters
 
@@ -21,18 +21,11 @@ Please check the supported registry values before creating a configuration.
 This configuration changes the JumboPacket Size.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterAdvancedProperty_JumboPacket_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterAdvancedProperty JumboPacket9014
         {

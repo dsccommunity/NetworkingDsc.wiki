@@ -1,4 +1,4 @@
-# NetworkTeamInterface
+﻿# NetworkTeamInterface
 
 ## Parameters
 
@@ -17,21 +17,14 @@ This resource is used to add network interfaces to a network team.
 
 ### Example 1
 
-Add New Network Team Interface
+Add New Network Team Interface.
 
 ```powershell
-Configuration Example
+Configuration NetworkTeamInterface_AddInterface_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetworkTeam HostTeam
         {
@@ -56,21 +49,14 @@ Configuration Example
 
 ### Example 2
 
-Remove a Network Team Interface
+Remove a Network Team Interface.
 
 ```powershell
-Configuration Example
+Configuration NetworkTeamInterface_RemoveInterface_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetworkTeam HostTeam
         {

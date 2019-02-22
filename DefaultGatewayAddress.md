@@ -1,4 +1,4 @@
-# DefaultGatewayAddress
+﻿# DefaultGatewayAddress
 
 ## Parameters
 
@@ -21,18 +21,11 @@ Remove the IPv4 default gateway from the network interface
 'Ethernet'.
 
 ```powershell
-Configuration Example
+Configuration DefaultGatewayAddress_RemoveDefaultGateway_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         DefaultGatewayAddress RemoveDefaultGateway
         {
@@ -48,20 +41,12 @@ Configuration Example
 Set the IPv4 default gateway of the network interface 'Ethernet'
 to '192.168.1.1'.
 
-
 ```powershell
-Configuration Example
+Configuration DefaultGatewayAddress_SetDefaultGateway_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         DefaultGatewayAddress SetDefaultGateway
         {

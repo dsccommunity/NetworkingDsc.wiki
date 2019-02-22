@@ -1,4 +1,4 @@
-# IPAddress
+﻿# IPAddress
 
 ## Parameters
 
@@ -7,6 +7,7 @@
 | **IPAddress** | Write | string[] | The desired IP address, optionally including prefix length using CIDR notation. ||
 | **InterfaceAlias** | Key | string | Alias of the network interface for which the IP address should be set. ||
 | **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
+| **KeepExistingAddress** | Write | boolean | Indicates whether or not existing IP addresses on an interface will be retained. ||
 
 ## Description
 
@@ -18,27 +19,20 @@ conjunction with disabling DHCP to set static IP addresses.
 ### Example 1
 
 Disabling DHCP and adding a static IP Address for IPv6 and IPv4
-using default prefix lengths for the matching address classes
+using default prefix lengths for the matching address classes.
 
 ```powershell
-Configuration Example
+Configuration IPAddress_AddingStaticIP_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        DhcpClient DisabledDhcpClient
+        NetIPInterface DisableDhcp
         {
-            State          = 'Disabled'
             InterfaceAlias = 'Ethernet'
-            AddressFamily  = 'IPv6'
+            AddressFamily  = 'IPv4'
+            Dhcp           = 'Disabled'
         }
 
         # If no prefix is supplied IPv6 will default to /64.
@@ -49,10 +43,12 @@ Configuration Example
             AddressFamily  = 'IPV6'
         }
 
-        # If no prefix is supplied then IPv4 will default to class based:
-        #  Class A - /8
-        #  Class B - /16
-        #  Class C - /24
+        <#
+            If no prefix is supplied then IPv4 will default to class based:
+            - Class A - /8
+            - Class B - /16
+            - Class C - /24
+        #>
         IPAddress NewIPv4Address
         {
             IPAddress      = '192.168.10.5'
@@ -65,27 +61,20 @@ Configuration Example
 
 ### Example 2
 
-Disabling DHCP and adding multiple static IP Addresses for IPv4 and IPv6
+Disabling DHCP and adding multiple static IP Addresses for IPv4 and IPv6.
 
 ```powershell
-Configuration Example
+Configuration IPAddress_AddingMultipleStaticIP_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        DhcpClient DisabledDhcpClient
+        NetIPInterface DisableDhcp
         {
-            State          = 'Disabled'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv6'
+            Dhcp           = 'Disabled'
         }
 
         IPAddress NewIPv6Address
@@ -111,24 +100,17 @@ Disabling DHCP and adding a static IP Address for IPv6 and IPv4
 using specified prefixes in CIDR notation.
 
 ```powershell
-Configuration Example
+Configuration IPAddress_AddingStaticIPWithPrefix_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        DhcpClient DisabledDhcpClient
+        NetIPInterface DisableDhcp
         {
-            State          = 'Disabled'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv6'
+            Dhcp           = 'Disabled'
         }
 
         IPAddress NewIPv6Address
@@ -143,6 +125,52 @@ Configuration Example
             IPAddress      = '192.168.10.5/24'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPV4'
+        }
+    }
+}
+```
+
+### Example 4
+
+Disabling DHCP and adding a static IP Address for IPv6 and IPv4
+using default prefix lengths for the matching address classes.
+Any existing IP addresses will be retained on the network adapter.
+
+```powershell
+Configuration IPAddress_AddingStaticIPKeepSettings_Config
+{
+    Import-DscResource -Module NetworkingDsc
+
+    Node localhost
+    {
+        NetIPInterface DisableDhcp
+        {
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+            Dhcp           = 'Disabled'
+        }
+
+        # If no prefix is supplied IPv6 will default to /64.
+        IPAddress NewIPv6Address
+        {
+            IPAddress           = '2001:4898:200:7:6c71:a102:ebd8:f482'
+            InterfaceAlias      = 'Ethernet'
+            AddressFamily       = 'IPV6'
+            KeepExistingAddress = $true
+        }
+
+        <#
+            If no prefix is supplied then IPv4 will default to class based:
+            - Class A - /8
+            - Class B - /16
+            - Class C - /24
+        #>
+        IPAddress NewIPv4Address
+        {
+            IPAddress           = '192.168.10.5'
+            InterfaceAlias      = 'Ethernet'
+            AddressFamily       = 'IPV4'
+            KeepExistingAddress = $true
         }
     }
 }

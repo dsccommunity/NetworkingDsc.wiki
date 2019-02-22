@@ -1,4 +1,4 @@
-# NetAdapterName
+﻿# NetAdapterName
 
 ## Parameters
 
@@ -28,18 +28,11 @@ Rename three network adapters identified by MAC addresses to
 Cluster, Management and SMB and then enable DHCP on them.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterName_RenameNetAdapterMacAddress_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterName RenameNetAdapterCluster
         {
@@ -47,11 +40,11 @@ Configuration Example
             MacAddress = '9C-D2-1E-61-B5-DA'
         }
 
-        DhcpClient EnableDhcpClientCluster
+        NetIPInterface EnableDhcpClientCluster
         {
-            State          = 'Enabled'
             InterfaceAlias = 'Cluster'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
 
         NetAdapterName RenameNetAdapterManagement
@@ -60,11 +53,11 @@ Configuration Example
             MacAddress = '9C-D2-1E-61-B5-DB'
         }
 
-        DhcpClient EnableDhcpClientManagement
+        NetIPInterface EnableDhcpClientManagement
         {
-            State          = 'Enabled'
             InterfaceAlias = 'Management'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
 
         NetAdapterName RenameNetAdapterSMB
@@ -73,11 +66,11 @@ Configuration Example
             MacAddress = '9C-D2-1E-61-B5-DC'
         }
 
-        DhcpClient EnableDhcpClientSMB
+        NetIPInterface EnableDhcpClientSMB
         {
-            State          = 'Enabled'
             InterfaceAlias = 'SMB'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
     }
 }
@@ -90,18 +83,11 @@ Rename the first three network adapters with Driver Description matching
 and SMB and then enable DHCP on them.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterName_RenameNetAdapterDriver_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterName RenameNetAdapterCluster
         {
@@ -110,11 +96,11 @@ Configuration Example
             InterfaceNumber   = 1
         }
 
-        DhcpClient EnableDhcpClientCluster
+        NetIPInterface EnableDhcpClientCluster
         {
-            State          = 'Enabled'
             InterfaceAlias = 'Cluster'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
 
         NetAdapterName RenameNetAdapterManagement
@@ -124,11 +110,11 @@ Configuration Example
             InterfaceNumber   = 2
         }
 
-        DhcpClient EnableDhcpClientManagement
+        NetIPInterface EnableDhcpClientManagement
         {
-            State          = 'Enabled'
             InterfaceAlias = 'Management'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
 
         NetAdapterName RenameNetAdapterSMB
@@ -138,11 +124,11 @@ Configuration Example
             InterfaceNumber   = 3
         }
 
-        DhcpClient EnableDhcpClientSMB
+        NetIPInterface EnableDhcpClientSMB
         {
-            State          = 'Enabled'
             InterfaceAlias = 'SMB'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
     }
 }

@@ -1,4 +1,4 @@
-# NetBios
+﻿# NetBios
 
 ## Parameters
 
@@ -15,21 +15,14 @@ This resource is used to enable or disable the NetBios on a network interface.
 
 ### Example 1
 
-Disable NetBios on Adapter
+Disable NetBios on Adapter.
 
 ```powershell
-Configuration Example
+Configuration NetBios_DisableNetBios_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -ModuleName NetworkingDsc
 
-    node $NodeName
+    Node localhost
     {
         NetBios DisableNetBios
         {

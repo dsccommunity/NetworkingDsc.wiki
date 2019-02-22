@@ -1,4 +1,4 @@
-# WinsSetting
+﻿# WinsSetting
 
 ## Parameters
 
@@ -20,18 +20,11 @@ LMHOSTS lookups and enable or disable DNS for name resolution over WINS.
 Disable LMHOSTS lookup and disable using DNS for WINS name resolution.
 
 ```powershell
-Configuration Example
+Configuration WinSetting_ConfigureWinsSetting_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         WinsSetting ConfigureWinsSettings
         {

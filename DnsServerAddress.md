@@ -1,4 +1,4 @@
-# DnsServerAddress
+﻿# DnsServerAddress
 
 ## Parameters
 
@@ -17,21 +17,14 @@ This resource is used to control a node's DNS Server address(s).
 
 ### Example 1
 
-Configure DNS Server for the Ethernet adapter
+Configure DNS Server for the Ethernet adapter.
 
 ```powershell
-Configuration Example
+Configuration DnsServerAddress_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         DnsServerAddress DnsServerAddress
         {
@@ -46,23 +39,16 @@ Configuration Example
 
 ### Example 2
 
-Configure primary and secondary DNS Server addresses on the Ethernet adapter
+Configure primary and secondary DNS Server addresses on the Ethernet adapter.
 
 ```powershell
-Configuration Example
+Configuration DnsServerAddress_PrimaryAndSecondary_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        DnsServerAddress DnsServerAddress
+        DnsServerAddress PrimaryAndSecondary
         {
             Address        = '10.0.0.2','10.0.0.40'
             InterfaceAlias = 'Ethernet'
@@ -75,27 +61,20 @@ Configuration Example
 
 ### Example 3
 
-Enabling DHCP for the IP Address and DNS on the adapter with alias 'Ethernet'.
+Enabling DHCP for the IPv4 Address and DNS on the adapter with alias 'Ethernet'.
 
 ```powershell
-Configuration Example
+Configuration DnsServerAddress_EnableDHCP_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        DhcpClient EnableDhcpClient
+        NetIPInterface EnableDhcp
         {
-            State          = 'Enabled'
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
         }
 
         DnsServerAddress EnableDhcpDNS
@@ -103,7 +82,6 @@ Configuration Example
             InterfaceAlias = 'Ethernet'
             AddressFamily  = 'IPv4'
         }
-
     }
 }
 ```

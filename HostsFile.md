@@ -1,4 +1,4 @@
-# HostsFile
+﻿# HostsFile
 
 ## Parameters
 
@@ -16,23 +16,16 @@ This resource is used to control entries on a the host file for a node.
 
 ### Example 1
 
-Add a new host to the host file
+Add a new host to the host file.
 
 ```powershell
-Configuration Example
+Configuration HostsFile_AddEntry_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        HostsFile HostEntry
+        HostsFile HostsFileAddEntry
         {
             HostName  = 'Host01'
             IPAddress = '192.168.0.1'
@@ -44,23 +37,16 @@ Configuration Example
 
 ### Example 2
 
-Remove a host from the hosts file
+Remove a host from the hosts file.
 
 ```powershell
-Configuration Example
+Configuration HostsFile_RemoveEntry_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        HostsFile HostEntry
+        HostsFile HostsFileRemoveEntry
         {
             HostName  = 'Host01'
             IPAddress = '192.168.0.1'

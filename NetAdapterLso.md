@@ -1,4 +1,4 @@
-# NetAdapterLso
+﻿# NetAdapterLso
 
 ## Parameters
 
@@ -20,18 +20,11 @@ network adapter.
 This configuration disables LSO for IPv6 on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterLso_DisableLsoIPv6_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterLso DisableLsoIPv6
         {
@@ -48,18 +41,11 @@ Configuration Example
 This configuration disables LSO for IPv4 on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterLso_DisableLsoIPv4_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterLso DisableLsoIPv4
         {

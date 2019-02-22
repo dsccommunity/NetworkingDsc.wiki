@@ -1,4 +1,4 @@
-# IPAddressOption
+﻿# IPAddressOption
 
 ## Parameters
 
@@ -23,18 +23,11 @@ this resource it allows the options of a single IP address to be set.
 Change the SkipAsSource option for a single IP address.
 
 ```powershell
-Configuration Example
+Configuration IPAddressOption_SetSkipAsSource_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         IPAddressOption SetSkipAsSource
         {

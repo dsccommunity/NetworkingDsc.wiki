@@ -1,4 +1,4 @@
-# NetAdapterBinding
+﻿# NetAdapterBinding
 
 ## Parameters
 
@@ -17,21 +17,14 @@ This resource is used to bind or unbind transport or filters to a network interf
 
 ### Example 1
 
-Disabling IPv6 for the Ethernet adapter
+Disabling IPv6 for the Ethernet adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterBinding_DisableIPv6_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         NetAdapterBinding DisableIPv6
         {

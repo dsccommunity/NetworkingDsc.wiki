@@ -1,4 +1,4 @@
-# NetConnectionProfile
+﻿# NetConnectionProfile
 
 ## Parameters
 
@@ -17,23 +17,16 @@ This resource is used to set a node's connection profile.
 
 ### Example 1
 
-Sets the Ethernet adapter to Public and IPv4/6 to Internet Connectivity
+Sets the Ethernet adapter to Public and IPv4/6 to Internet Connectivity.
 
 ```powershell
-Configuration Example
+Configuration NetConnectionProfile_SetPublicEnableInternet_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        NetConnectionProfile Example
+        NetConnectionProfile SetPublicEnableInternet
         {
             InterfaceAlias   = 'Ethernet'
             NetworkCategory  = 'Public'
@@ -47,23 +40,16 @@ Configuration Example
 ### Example 2
 
 Sets the Ethernet adapter to Private but does not change
-IPv4 or IPv6 connectivity
+IPv4 or IPv6 connectivity.
 
 ```powershell
-Configuration Example
+Configuration NetConnectionProfile_SetPrivate_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        NetConnectionProfile Example
+        NetConnectionProfile SetPrivate
         {
             InterfaceAlias   = 'Ethernet'
             NetworkCategory  = 'Private'

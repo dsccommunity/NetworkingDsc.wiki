@@ -1,4 +1,4 @@
-# NetAdapterRdma
+﻿# NetAdapterRdma
 
 ## Parameters
 
@@ -18,20 +18,13 @@ This resource is used to enable or disable RDMA on a network adapter.
 This configuration disables RDMA setting on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterRdma_DisableRdmaSettings_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        NetAdapterRdma SMBAdapter1
+        NetAdapterRdma DisableRdmaSettings
         {
             Name = 'SMB1_1'
             Enabled = $false
@@ -45,20 +38,13 @@ Configuration Example
 This configuration enables RDMA setting on the network adapter.
 
 ```powershell
-Configuration Example
+Configuration NetAdapterRdma_EnableRdmaSettings_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        NetAdapterRdma SMBAdapter1
+        NetAdapterRdma EnableRdmaSettings
         {
             Name = 'SMB1_1'
             Enabled = $true

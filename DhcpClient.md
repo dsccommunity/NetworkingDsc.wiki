@@ -1,5 +1,9 @@
 # DhcpClient
 
+> Warning! This resource has been deprecated as of v7.0.0.0.
+> Please use the `Dhcp` property of the [NetIPInterface](NetIPInterface.md)
+> resource instead.
+
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |

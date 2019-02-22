@@ -1,4 +1,4 @@
-# DnsConnectionSuffix
+﻿# DnsConnectionSuffix
 
 ## Parameters
 
@@ -18,23 +18,17 @@ This resource is used to control interface-specific DNS client configurations on
 
 ### Example 1
 
-This configuration will set a DNS connection-specific suffix on a network interface that is identified by its alias.
+This configuration will set a DNS connection-specific suffix on a network interface that
+is identified by its alias.
 
 ```powershell
-Configuration Example
+Configuration DnsConnectionSuffix_AddSpecificSuffix_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        DnsConnectionSuffix DnsConnectionSuffix
+        DnsConnectionSuffix AddSpecificSuffix
         {
             InterfaceAlias           = 'Ethernet'
             ConnectionSpecificSuffix = 'contoso.com'

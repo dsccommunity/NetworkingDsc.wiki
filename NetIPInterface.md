@@ -1,4 +1,4 @@
-# NetIPInterface
+﻿# NetIPInterface
 
 ## Parameters
 
@@ -9,6 +9,7 @@
 | **AdvertiseDefaultRoute** | Write | String | Specifies the default router advertisement for an interface. |Enabled,  Disabled|
 | **Advertising** | Write | String | Specifies the router advertisement value for the IP interface. |Enabled,  Disabled|
 | **AutomaticMetric** | Write | String | Specifies the value for automatic metric calculation. |Enabled,  Disabled|
+| **Dhcp** | Write | String | Specifies the Dynamic Host Configuration Protocol (DHCP) value for an IP interface. |Enabled,  Disabled|
 | **DirectedMacWolPattern** | Write | String | Specifies the wake-up packet value for an IP interface. |Enabled,  Disabled|
 | **EcnMarking** | Write | String | Specifies the value for Explicit Congestion Notification (ECN) marking. |Disabled,  UseEct1,  UseEct0,  AppDecide|
 | **ForceArpNdWolPattern** | Write | String | Specifies the Wake On LAN (WOL) value for the IP interface. |Enabled,  Disabled|
@@ -18,6 +19,8 @@
 | **NeighborUnreachabilityDetection** | Write | String | Specifies the value for Neighbor Unreachability Detection (NUD). |Enabled,  Disabled|
 | **OtherStatefulConfiguration** | Write | String | Specifies the value for configuration other than addresses. |Enabled,  Disabled|
 | **RouterDiscovery** | Write | String | Specifies the value for router discovery for an IP interface. |Enabled,  Disabled,  ControlledByDHCP|
+| **WeakHostReceive** | Write | String | Specifies the receive value for a weak host model. |Enabled,  Disabled|
+| **WeakHostSend** | Write | String | Specifies the send value for a weak host model. |Enabled,  Disabled|
 
 ## Description
 
@@ -43,13 +46,13 @@ This example enables the following settings on the IPv4 network interface with a
 The EcnMarking parameter will be set to AppDecide.
 
 ```powershell
-Configuration Example
+Configuration NetIPInterface_MultipleSettings_Config
 {
     Import-DscResource -Module NetworkingDsc
 
     Node localhost
     {
-        NetIPInterface EnableSettings
+        NetIPInterface MultipleSettings
         {
             InterfaceAlias                  = 'Ethernet'
             AddressFamily                   = 'IPv4'
@@ -65,6 +68,75 @@ Configuration Example
             NeighborUnreachabilityDetection = 'Enabled'
             OtherStatefulConfiguration      = 'Enabled'
             RouterDiscovery                 = 'Enabled'
+        }
+    }
+}
+```
+
+### Example 2
+
+Enabling DHCP for the IPv4 Address and DNS on the adapter with alias 'Ethernet'.
+
+```powershell
+Configuration NetIPInterface_EnableDHCP_Config
+{
+    Import-DscResource -Module NetworkingDsc
+
+    Node localhost
+    {
+        NetIPInterface EnableDhcp
+        {
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+            Dhcp           = 'Enabled'
+        }
+
+        DnsServerAddress EnableDhcpDNS
+        {
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+        }
+    }
+}
+```
+
+### Example 3
+
+Disable the weak host receive IPv4 setting for the network adapter with alias 'Ethernet'.
+
+```powershell
+Configuration NetIPInterface_DisableWeakHostReceive_Config
+{
+    Import-DscResource -Module NetworkingDsc
+
+    Node localhost
+    {
+        NetIPInterface DisableWeakHostReceiving
+        {
+            InterfaceAlias  = 'Ethernet'
+            AddressFamily   = 'IPv4'
+            WeakHostReceive = 'Disabled'
+        }
+    }
+}
+```
+
+### Example 4
+
+Disable the weak host send IPv4 setting for the network adapter with alias 'Ethernet'.
+
+```powershell
+Configuration NetIPInterface_DisableWeakHostSend_Config
+{
+    Import-DscResource -Module NetworkingDsc
+
+    Node localhost
+    {
+        NetIPInterface DisableWeakHostSend
+        {
+            InterfaceAlias = 'Ethernet'
+            AddressFamily  = 'IPv4'
+            WeakHostSend   = 'Disabled'
         }
     }
 }

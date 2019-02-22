@@ -1,4 +1,4 @@
-# ProxySettings
+﻿# ProxySettings
 
 ## Parameters
 
@@ -26,20 +26,13 @@ The resource is used to configure internet proxy settings for a computer.
 Sets the computer to automatically detect the proxy settings.
 
 ```powershell
-Configuration Example
+Configuration ProxySettings_AutoDetectProxy_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        ProxySettings AutoConfigurationProxy
+        ProxySettings AutoDetectProxy
         {
             IsSingleInstance        = 'Yes'
             Ensure                  = 'Present'
@@ -57,18 +50,11 @@ Sets the computer to use an automatic WPAD configuration script that will
 be downloaded from the URL 'http://wpad.contoso.com/wpad.dat'.
 
 ```powershell
-Configuration Example
+Configuration ProxySettings_AutoConfigurationProxy_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         ProxySettings AutoConfigurationProxy
         {
@@ -91,18 +77,11 @@ starting with 'web1' or 'web2' or any local addresses will not be sent
 to the proxy.
 
 ```powershell
-Configuration Example
+Configuration ProxySettings_ManualProxy_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         ProxySettings ManualProxy
         {

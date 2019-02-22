@@ -32,23 +32,16 @@ Advanced Security profiles.
 
 ### Example 1
 
-Configure the Private Firewall Profile
+Configure the Private Firewall Profile.
 
 ```powershell
-Configuration Example
+Configuration FirewallProfile_ConfigurePrivateFirewallProfile_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DscResource -Module NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
-        FirewallProfile FirewallProfilePrivate
+        FirewallProfile ConfigurePrivateFirewallProfile
         {
             Name = 'Private'
             Enabled = 'True'

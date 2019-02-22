@@ -1,4 +1,4 @@
-# Route
+﻿# Route
 
 ## Parameters
 
@@ -21,21 +21,14 @@ This resource is used to control static routes on an interface for a node.
 
 ### Example 1
 
-Add a net route to the Ethernet interface
+Add a net route to the Ethernet interface.
 
 ```powershell
-Configuration Example
+Configuration Route_AddRoute_Config
 {
-    param
-    (
-        [Parameter()]
-        [System.String[]]
-        $NodeName = 'localhost'
-    )
-
     Import-DSCResource -ModuleName NetworkingDsc
 
-    Node $NodeName
+    Node localhost
     {
         Route NetRoute1
         {
