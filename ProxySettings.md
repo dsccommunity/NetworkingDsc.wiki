@@ -1,19 +1,19 @@
-﻿# ProxySettings
+# ProxySettings
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. |Yes|
-| **Ensure** | Write | String | Specifies if computer proxy settings should be set. Defaults to 'Present'. |Present, Absent|
-| **ConnectionType** | Write | String | Defines if the proxy settings should be configured for default connections, legacy connections or all connections. Defaults to 'All'. |All, Default, Legacy|
-| **EnableAutoDetection** | Write | Boolean | Enable automatic detection of the proxy settings. Defaults to 'False'. ||
-| **EnableAutoConfiguration** | Write | Boolean | Use automatic configuration script for specifying proxy settings. Defaults to 'False'. ||
-| **EnableManualProxy** | Write | Boolean | Use manual proxy server settings. Defaults to 'False'. ||
-| **AutoConfigURL** | Write | String | The URL of the automatic configuration script to specify the proxy settings. Should be specified if 'EnableAutoConfiguration' is 'True'. ||
-| **ProxyServer** | Write | String | The address and port of the manual proxy server to use. Should be specified if 'EnableManualProxy' is 'True'. ||
-| **ProxyServerExceptions** | Write | String[] | Bypass proxy server for addresses starting with addresses in this list. ||
-| **ProxyServerBypassLocal** | Write | Boolean | Bypass proxy server for local addresses. Defaults to 'False'. ||
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **Ensure** | Write | String | Specifies if computer proxy settings should be set. Defaults to 'Present'. | Present, Absent |
+| **ConnectionType** | Write | String | Defines if the proxy settings should be configured for default connections, legacy connections or all connections. Defaults to 'All'. | All, Default, Legacy |
+| **EnableAutoDetection** | Write | Boolean | Enable automatic detection of the proxy settings. Defaults to 'False'. | |
+| **EnableAutoConfiguration** | Write | Boolean | Use automatic configuration script for specifying proxy settings. Defaults to 'False'. | |
+| **EnableManualProxy** | Write | Boolean | Use manual proxy server settings. Defaults to 'False'. | |
+| **AutoConfigURL** | Write | String | The URL of the automatic configuration script to specify the proxy settings. Should be specified if 'EnableAutoConfiguration' is 'True'. | |
+| **ProxyServer** | Write | String | The address and port of the manual proxy server to use. Should be specified if 'EnableManualProxy' is 'True'. | |
+| **ProxyServerExceptions** | Write | StringArray[] | Bypass proxy server for addresses starting with addresses in this list. | |
+| **ProxyServerBypassLocal** | Write | Boolean | Bypass proxy server for local addresses. Defaults to 'False'. | |
 
 ## Description
 

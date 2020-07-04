@@ -1,11 +1,11 @@
-﻿# NetAdapterRdma
+# NetAdapterRdma
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | Specifies the name of network adapter for which RDMA needs to be configured. ||
-| **Enabled** | Write | Boolean | Specifies if the RDMA configuration should be enabled or disabled. Defaults to $true. ||
+| **Name** | Key | String | Specifies the name of network adapter for which RDMA needs to be configured. | |
+| **Enabled** | Write | Boolean | Specifies if the RDMA configuration should be enabled or disabled. Defaults to $true. | |
 
 ## Description
 

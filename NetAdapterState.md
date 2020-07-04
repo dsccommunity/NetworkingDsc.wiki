@@ -1,11 +1,11 @@
-﻿# NetAdapterState
+# NetAdapterState
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | Specifies the name of network adapter. ||
-| **State** | Required | String | Specifies the desired state of the network adapter |Enabled, Disabled|
+| **Name** | Key | String | Specifies the name of network adapter. | |
+| **State** | Required | String | Specifies the desired state of the network adapter | Enabled, Disabled |
 
 ## Description
 

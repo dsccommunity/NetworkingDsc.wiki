@@ -1,13 +1,13 @@
-﻿# NetAdapterBinding
+# NetAdapterBinding
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | Specifies the alias of a network interface. Supports the use of '*'. ||
-| **ComponentId** | Key | string | Specifies the underlying name of the transport or filter in the following form - ms_xxxx, such as ms_tcpip. ||
-| **State** | Write | string | Specifies if the component ID for the Interface should be Enabled or Disabled. |Enabled,  Disabled|
-| **CurrentState** | Read | string | Returns the current state of the component ID for the Interfaces. |Enabled,  Disabled, Mixed|
+| **InterfaceAlias** | Key | String | Specifies the alias of a network interface. Supports the use of '*'. | |
+| **ComponentId** | Key | String | Specifies the underlying name of the transport or filter in the following form - ms_xxxx, such as ms_tcpip. | |
+| **State** | Write | String | Specifies if the component ID for the Interface should be Enabled or Disabled. | Enabled, Disabled |
+| **CurrentState** | Read | String | Returns the current state of the component ID for the Interfaces. | Enabled, Disabled, Mixed |
 
 ## Description
 

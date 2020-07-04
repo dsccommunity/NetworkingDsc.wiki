@@ -1,13 +1,13 @@
-﻿# IPAddress
+# IPAddress
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IPAddress** | Write | string[] | The desired IP address, optionally including prefix length using CIDR notation. ||
-| **InterfaceAlias** | Key | string | Alias of the network interface for which the IP address should be set. ||
-| **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
-| **KeepExistingAddress** | Write | boolean | Indicates whether or not existing IP addresses on an interface will be retained. ||
+| **IPAddress** | Write | StringArray[] | The desired IP address, optionally including prefix length using CIDR notation. | |
+| **InterfaceAlias** | Key | String | Alias of the network interface for which the IP address should be set. | |
+| **AddressFamily** | Key | String | IP address family. | IPv4, IPv6 |
+| **KeepExistingAddress** | Write | Boolean | Indicates whether or not existing IP addresses on an interface will be retained. | |
 
 ## Description
 

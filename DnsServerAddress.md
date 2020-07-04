@@ -1,13 +1,13 @@
-﻿# DnsServerAddress
+# DnsServerAddress
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | Alias of the network interface for which the DNS server address is set. ||
-| **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
-| **Address** | Write | string[] | The desired DNS Server address(es). Exclude to enable DHCP. ||
-| **Validate** | Write | boolean | Requires that the DNS Server addresses be validated if they are updated. It will cause the resource to throw a 'A general error occurred that is not covered by a more specific error code.' error if set to True and specified DNS Servers are not accessible. ||
+| **InterfaceAlias** | Key | String | Alias of the network interface for which the DNS server address is set. | |
+| **AddressFamily** | Key | String | IP address family. | IPv4, IPv6 |
+| **Address** | Write | StringArray[] | The desired DNS Server address(es). Exclude to enable DHCP. | |
+| **Validate** | Write | Boolean | Requires that the DNS Server addresses be validated if they are updated. It will cause the resource to throw a 'A general error occurred that is not covered by a more specific error code.' error if set to True and specified DNS Servers are not accessible. | |
 
 ## Description
 

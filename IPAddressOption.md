@@ -1,11 +1,11 @@
-﻿# IPAddressOption
+# IPAddressOption
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IPAddress** | Key | string | The target IP address, must already be configured on the system. ||
-| **SkipAsSource** | Write | boolean | Skip as source option of the ip address. ||
+| **IPAddress** | Key | String | The target IP address, must already be configured on the system. | |
+| **SkipAsSource** | Write | Boolean | Skip as source option of the ip address. | |
 
 ## Description
 

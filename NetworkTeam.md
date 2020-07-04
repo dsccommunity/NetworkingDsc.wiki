@@ -1,14 +1,14 @@
-﻿# NetworkTeam
+# NetworkTeam
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **Name** | Key | String | Specifies the name of the network team to create. ||
-| **TeamMembers** | Required | String[] | Specifies the network interfaces that should be a part of the network team. This is a comma-separated list. ||
-| **TeamingMode** | Write | String | Specifies the teaming mode configuration. |SwitchIndependent, LACP, Static|
-| **LoadBalancingAlgorithm** | Write | String | Specifies the load balancing algorithm for the network team. |Dynamic, HyperVPort, IPAddresses, MacAddresses, TransportPorts|
-| **Ensure** | Write | String | Specifies if the network team should be created or deleted. Defaults to 'Present'. |Present, Absent|
+| **Name** | Key | String | Specifies the name of the network team to create. | |
+| **TeamMembers** | Required | StringArray[] | Specifies the network interfaces that should be a part of the network team. This is a comma-separated list. | |
+| **TeamingMode** | Write | String | Specifies the teaming mode configuration. | SwitchIndependent, LACP, Static |
+| **LoadBalancingAlgorithm** | Write | String | Specifies the load balancing algorithm for the network team. | Dynamic, HyperVPort, IPAddresses, MacAddresses, TransportPorts |
+| **Ensure** | Write | String | Specifies if the network team should be created or deleted. Defaults to 'Present'. | Present, Absent |
 
 ## Description
 

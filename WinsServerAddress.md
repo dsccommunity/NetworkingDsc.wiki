@@ -1,11 +1,11 @@
-﻿# WinsServerAddress
+# WinsServerAddress
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | Alias of the network interface for which the WINS server address is set. ||
-| **Address** | Write | string[] | The desired WINS Server address(es). Exclude to remove all WINS servers. ||
+| **InterfaceAlias** | Key | String | Alias of the network interface for which the WINS server address is set. | |
+| **Address** | Write | StringArray[] | The desired WINS Server address(es). Exclude to remove all WINS servers. | |
 
 ## Description
 

@@ -1,13 +1,13 @@
-﻿# NetAdapterAdvancedProperty
+# NetAdapterAdvancedProperty
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **NetworkAdapterName** | Key | String | Specifies the name of the network adapter to set the advanced property for. ||
-| **RegistryKeyword** | Key | String | Specifies the registry keyword that should be in desired state. ||
-| **RegistryValue** | Required | String | Specifies the value of the registry keyword. ||
-| **DisplayValue** | Read | String | Output Display value of selected RegistryKeyword. ||
+| **NetworkAdapterName** | Key | String | Specifies the name of the network adapter to set the advanced property for. | |
+| **RegistryKeyword** | Key | String | Specifies the registry keyword that should be in desired state. | |
+| **RegistryValue** | Required | String | Specifies the value of the registry keyword. | |
+| **DisplayValue** | Read | String | Output Display value of selected RegistryKeyword. | |
 
 ## Description
 

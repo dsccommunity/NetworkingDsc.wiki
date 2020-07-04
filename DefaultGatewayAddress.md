@@ -1,12 +1,12 @@
-﻿# DefaultGatewayAddress
+# DefaultGatewayAddress
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | string | Alias of the network interface for which the default gateway address is set. ||
-| **AddressFamily** | Key | string | IP address family. |IPv4,  IPv6|
-| **Address** | Write | string | The desired default gateway address - if not provided default gateway will be removed. ||
+| **InterfaceAlias** | Key | String | Alias of the network interface for which the default gateway address is set. | |
+| **AddressFamily** | Key | String | IP address family. | IPv4, IPv6 |
+| **Address** | Write | String | The desired default gateway address - if not provided default gateway will be removed. | |
 
 ## Description
 

@@ -1,12 +1,12 @@
-﻿# WinsSetting
+# WinsSetting
 
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. |Yes|
-| **EnableLmHosts** | Write | Boolean | Specifies if LMHOSTS lookup should be enabled for all network adapters with TCP/IP enabled. ||
-| **EnableDns** | Write | Boolean | Specifies if DNS is enabled for name resolution over WINS for all network adapters with TCP/IP enabled. ||
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **EnableLmHosts** | Write | Boolean | Specifies if LMHOSTS lookup should be enabled for all network adapters with TCP/IP enabled. | |
+| **EnableDns** | Write | Boolean | Specifies if DNS is enabled for name resolution over WINS for all network adapters with TCP/IP enabled. | |
 
 ## Description
 

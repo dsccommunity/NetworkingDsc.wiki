@@ -1,12 +1,14 @@
 # Welcome to the NetworkingDsc wiki
 
+<sup>*NetworkingDsc v8.1.0-preview0001*</sup>
+
 Here you will find all the information you need to make use of the NetworkingDsc
 DSC resources, including details of the resources that are available, current
 capabilities and known issues, and information to help plan a DSC based
 implementation of NetworkingDsc.
 
 Please leave comments, feature requests, and bug reports in then
-[issues section](../issues) for this module.
+[issues section](https://github.com/dsccommunity/NetworkingDsc/issues) for this module.
 
 ## Getting started
 
@@ -28,34 +30,6 @@ DSC resources available:
 Get-DscResource -Module NetworkingDsc
 ```
 
-## Included resources
+## Change Log
 
-- [DefaultGatewayAddress](DefaultGatewayAddress)
-- [DhcpClient](DhcpClient)
-- [DnsClientGlobalSetting](DnsClientGlobalSetting)
-- [DnsConnectionSuffix](DnsConnectionSuffix)
-- [DNSServerAddress](DNSServerAddress)
-- [Firewall](Firewall)
-- [FirewallProfile](FirewallProfile)
-- [HostsFile](HostsFile)
-- [IPAddress](IPAddress)
-- [IPAddressOption](IPAddressOption)
-- [NetAdapterAdvancedProperty](NetAdapterAdvancedProperty)
-- [NetAdapterBinding](NetAdapterBinding)
-- [NetAdapterLso](NetAdapterLso)
-- [NetAdapterName](NetAdapterName)
-- [NetAdapterRDMA](NetAdapterRDMA)
-- [NetAdapterRsc](NetAdapterRsc)
-- [NetAdapterRss](NetAdapterRss)
-- [NetAdapterState](NetAdapterState)
-- [NetBIOS](NetBIOS)
-- [NetConnectionProfile](NetConnectionProfile)
-- [NetIPInterface](NetIPInterface)
-- [NetworkTeam](NetworkTeam)
-- [NetworkTeamInterface](NetworkTeamInterface)
-- [ProxySettings](ProxySettings)
-- [Route](Route)
-- [WeakHostSend](WeakHostSend)
-- [WeakHostReceive](WeakHostReceive)
-- [WinsServerAddress](WinsServerAddress)
-- [WinsSetting](WinsSetting)
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/NetworkingDsc/blob/master/CHANGELOG.md).
