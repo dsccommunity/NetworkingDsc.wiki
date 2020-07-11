@@ -21,6 +21,7 @@
 | **RouterDiscovery** | Write | String | Specifies the value for router discovery for an IP interface. | Enabled, Disabled, ControlledByDHCP |
 | **WeakHostReceive** | Write | String | Specifies the receive value for a weak host model. | Enabled, Disabled |
 | **WeakHostSend** | Write | String | Specifies the send value for a weak host model. | Enabled, Disabled |
+| **NlMtu** | Write | UInt32 | Specifies the network layer Maximum Transmission Unit (MTU) value, in bytes, for an IP interface. | |
 
 ## Description
 
@@ -43,6 +44,7 @@ This example enables the following settings on the IPv4 network interface with a
 - NeighborUnreachabilityDetection
 - OtherStatefulConfiguration
 - RouterDiscovery
+- NlMtu
 The EcnMarking parameter will be set to AppDecide.
 
 ```powershell
@@ -68,6 +70,7 @@ Configuration NetIPInterface_MultipleSettings_Config
             NeighborUnreachabilityDetection = 'Enabled'
             OtherStatefulConfiguration      = 'Enabled'
             RouterDiscovery                 = 'Enabled'
+            NlMtu                           = 1576
         }
     }
 }
