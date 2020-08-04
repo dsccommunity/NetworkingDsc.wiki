@@ -1,6 +1,6 @@
 # Welcome to the NetworkingDsc wiki
 
-<sup>*NetworkingDsc v8.1.0-preview0003*</sup>
+<sup>*NetworkingDsc v8.1.0*</sup>
 
 Here you will find all the information you need to make use of the NetworkingDsc
 DSC resources, including details of the resources that are available, current
