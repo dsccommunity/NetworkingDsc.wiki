@@ -6,8 +6,8 @@
 | --- | --- | --- | --- | --- |
 | **InterfaceAlias** | Key | String | Specifies the alias of a network interface. Supports the use of '*'. | |
 | **ComponentId** | Key | String | Specifies the underlying name of the transport or filter in the following form - ms_xxxx, such as ms_tcpip. | |
-| **State** | Write | String | Specifies if the component ID for the Interface should be Enabled or Disabled. | Enabled, Disabled |
-| **CurrentState** | Read | String | Returns the current state of the component ID for the Interfaces. | Enabled, Disabled, Mixed |
+| **State** | Write | String | Specifies if the component ID for the Interface should be Enabled or Disabled. | `Enabled`, `Disabled` |
+| **CurrentState** | Read | String | Returns the current state of the component ID for the Interfaces. | `Enabled`, `Disabled`, `Mixed` |
 
 ## Description
 

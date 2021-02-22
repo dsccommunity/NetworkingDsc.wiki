@@ -5,13 +5,21 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Specifies the name of network adapter. | |
-| **Protocol** | Required | String | Specifies which protocol to make changes to. | V1IPv4, IPv4, IPv6 |
+| **Protocol** | Key | String | Specifies which protocol to make changes to. | `V1IPv4`, `IPv4`, `IPv6` |
 | **State** | Required | Boolean | Specifies whether LSO should be enabled or disabled. | |
 
 ## Description
 
 This resource is used to enable or disable LSO for specific protocols on a
 network adapter.
+
+The following table shows configuration overlap with [NetAdapterAdvancedProperty](https://github.com/dsccommunity/NetworkingDsc/wiki/NetAdapterAdvancedProperty).
+
+| NetAdapterLso | | NetAdapterAdvancedProperty |
+| -------------------- | ---- | ------------------------------------ |
+| V1IPv4 | = | Not Available |
+| IPv4 | = | *LsoV2IPv4 |
+| IPv6 | = | *LsoV2IPv6 |
 
 ## Examples
 

@@ -5,9 +5,9 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **InterfaceAlias** | Key | String | Specifies the alias for the Interface that is being changed. | |
-| **IPv4Connectivity** | Write | String | Sets the Network Category for the interface. | Disconnected, NoTraffic, Subnet, LocalNetwork, Internet |
-| **IPv6Connectivity** | Write | String | Specifies the IPv4 Connection Value. | Disconnected, NoTraffic, Subnet, LocalNetwork, Internet |
-| **NetworkCategory** | Write | String | Specifies the IPv6 Connection Value. | Public, Private |
+| **IPv4Connectivity** | Write | String | Sets the Network Category for the interface. | `Disconnected`, `NoTraffic`, `Subnet`, `LocalNetwork`, `Internet` |
+| **IPv6Connectivity** | Write | String | Specifies the IPv4 Connection Value. | `Disconnected`, `NoTraffic`, `Subnet`, `LocalNetwork`, `Internet` |
+| **NetworkCategory** | Write | String | Specifies the IPv6 Connection Value. | `Public`, `Private` |
 
 ## Description
 

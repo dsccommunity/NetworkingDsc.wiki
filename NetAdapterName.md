@@ -7,7 +7,7 @@
 | **NewName** | Key | String | Specifies the new name of the network adapter. | |
 | **Name** | Write | String | This is the name of the network adapter to find. | |
 | **PhysicalMediaType** | Write | String | This is the media type of the network adapter to find. | |
-| **Status** | Write | String | This is the status of the network adapter to find. | Up, Disconnected, Disabled |
+| **Status** | Write | String | This is the status of the network adapter to find. | `Up`, `Disconnected`, `Disabled` |
 | **MacAddress** | Write | String | This is the MAC address of the network adapter to find. | |
 | **InterfaceDescription** | Write | String | This is the interface description of the network adapter to find. | |
 | **InterfaceIndex** | Write | UInt32 | This is the interface index of the network adapter to find. | |

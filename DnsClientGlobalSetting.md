@@ -4,7 +4,7 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | Yes |
+| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
 | **SuffixSearchList** | Write | StringArray[] | Specifies a list of global suffixes that can be used in the specified order by the DNS client for resolving the IP address of the computer name. | |
 | **UseDevolution** | Write | Boolean | Specifies that devolution is activated. | |
 | **DevolutionLevel** | Write | UInt32 | Specifies the number of labels up to which devolution should occur. | |

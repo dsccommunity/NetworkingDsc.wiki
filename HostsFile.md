@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 | **HostName** | Key | String | Specifies the name of the computer that will be mapped to an IP address. | |
 | **IPAddress** | Write | String | Specifies the IP Address that should be mapped to the host name. | |
-| **Ensure** | Write | String | Specifies if the hosts file entry should be created or deleted. | Present, Absent |
+| **Ensure** | Write | String | Specifies if the hosts file entry should be created or deleted. | `Present`, `Absent` |
 
 ## Description
 

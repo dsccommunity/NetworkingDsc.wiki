@@ -5,22 +5,22 @@
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **InterfaceAlias** | Key | String | Alias of the network interface to configure. | |
-| **AddressFamily** | Key | String | IP address family on the interface to configure. | IPv4, IPv6 |
-| **AdvertiseDefaultRoute** | Write | String | Specifies the default router advertisement for an interface. | Enabled, Disabled |
-| **Advertising** | Write | String | Specifies the router advertisement value for the IP interface. | Enabled, Disabled |
-| **AutomaticMetric** | Write | String | Specifies the value for automatic metric calculation. | Enabled, Disabled |
-| **Dhcp** | Write | String | Specifies the Dynamic Host Configuration Protocol (DHCP) value for an IP interface. | Enabled, Disabled |
-| **DirectedMacWolPattern** | Write | String | Specifies the wake-up packet value for an IP interface. | Enabled, Disabled |
-| **EcnMarking** | Write | String | Specifies the value for Explicit Congestion Notification (ECN) marking. | Disabled, UseEct1, UseEct0, AppDecide |
-| **ForceArpNdWolPattern** | Write | String | Specifies the Wake On LAN (WOL) value for the IP interface. | Enabled, Disabled |
-| **Forwarding** | Write | String | Specifies the packet forwarding value for the IP interface. | Enabled, Disabled |
-| **IgnoreDefaultRoutes** | Write | String | Specifies a value for Default Route advertisements. | Enabled, Disabled |
-| **ManagedAddressConfiguration** | Write | String | Specifies the value for managed address configuration. | Enabled, Disabled |
-| **NeighborUnreachabilityDetection** | Write | String | Specifies the value for Neighbor Unreachability Detection (NUD). | Enabled, Disabled |
-| **OtherStatefulConfiguration** | Write | String | Specifies the value for configuration other than addresses. | Enabled, Disabled |
-| **RouterDiscovery** | Write | String | Specifies the value for router discovery for an IP interface. | Enabled, Disabled, ControlledByDHCP |
-| **WeakHostReceive** | Write | String | Specifies the receive value for a weak host model. | Enabled, Disabled |
-| **WeakHostSend** | Write | String | Specifies the send value for a weak host model. | Enabled, Disabled |
+| **AddressFamily** | Key | String | IP address family on the interface to configure. | `IPv4`, `IPv6` |
+| **AdvertiseDefaultRoute** | Write | String | Specifies the default router advertisement for an interface. | `Enabled`, `Disabled` |
+| **Advertising** | Write | String | Specifies the router advertisement value for the IP interface. | `Enabled`, `Disabled` |
+| **AutomaticMetric** | Write | String | Specifies the value for automatic metric calculation. | `Enabled`, `Disabled` |
+| **Dhcp** | Write | String | Specifies the Dynamic Host Configuration Protocol (DHCP) value for an IP interface. | `Enabled`, `Disabled` |
+| **DirectedMacWolPattern** | Write | String | Specifies the wake-up packet value for an IP interface. | `Enabled`, `Disabled` |
+| **EcnMarking** | Write | String | Specifies the value for Explicit Congestion Notification (ECN) marking. | `Disabled`, `UseEct1`, `UseEct0`, `AppDecide` |
+| **ForceArpNdWolPattern** | Write | String | Specifies the Wake On LAN (WOL) value for the IP interface. | `Enabled`, `Disabled` |
+| **Forwarding** | Write | String | Specifies the packet forwarding value for the IP interface. | `Enabled`, `Disabled` |
+| **IgnoreDefaultRoutes** | Write | String | Specifies a value for Default Route advertisements. | `Enabled`, `Disabled` |
+| **ManagedAddressConfiguration** | Write | String | Specifies the value for managed address configuration. | `Enabled`, `Disabled` |
+| **NeighborUnreachabilityDetection** | Write | String | Specifies the value for Neighbor Unreachability Detection (NUD). | `Enabled`, `Disabled` |
+| **OtherStatefulConfiguration** | Write | String | Specifies the value for configuration other than addresses. | `Enabled`, `Disabled` |
+| **RouterDiscovery** | Write | String | Specifies the value for router discovery for an IP interface. | `Enabled`, `Disabled`, `ControlledByDHCP` |
+| **WeakHostReceive** | Write | String | Specifies the receive value for a weak host model. | `Enabled`, `Disabled` |
+| **WeakHostSend** | Write | String | Specifies the send value for a weak host model. | `Enabled`, `Disabled` |
 | **NlMtu** | Write | UInt32 | Specifies the network layer Maximum Transmission Unit (MTU) value, in bytes, for an IP interface. | |
 | **InterfaceMetric** | Write | UInt32 | Specifies the metric for an IP interface. | |
 

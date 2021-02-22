@@ -8,7 +8,7 @@
 | **ConnectionSpecificSuffix** | Required | String | DNS connection-specific suffix to assign to the network interface. | |
 | **RegisterThisConnectionsAddress** | Write | Boolean | Specifies that the IP address for this connection is to be registered. | |
 | **UseSuffixWhenRegistering** | Write | Boolean | Specifies that this host name and the connection specific suffix for this connection are to be registered. | |
-| **Ensure** | Write | String | Ensure that the network interface connection-specific suffix is present or not. | Present, Absent |
+| **Ensure** | Write | String | Ensure that the network interface connection-specific suffix is present or not. | `Present`, `Absent` |
 
 ## Description
 
