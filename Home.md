@@ -1,6 +1,6 @@
 # Welcome to the NetworkingDsc wiki
 
-<sup>*NetworkingDsc v8.3.0-preview0002*</sup>
+<sup>*NetworkingDsc v8.3.0-preview0003*</sup>
 
 Here you will find all the information you need to make use of the NetworkingDsc
 DSC resources, including details of the resources that are available, current
@@ -32,4 +32,4 @@ Get-DscResource -Module NetworkingDsc
 
 ## Change Log
 
-A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/NetworkingDsc/blob/master/CHANGELOG.md).
+A full list of changes in each version can be found in the [change log](https://github.com/dsccommunity/NetworkingDsc/blob/main/CHANGELOG.md).
