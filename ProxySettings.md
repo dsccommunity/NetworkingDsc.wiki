@@ -4,8 +4,8 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **IsSingleInstance** | Key | String | Specifies the resource is a single instance, the value must be 'Yes'. | `Yes` |
-| **Ensure** | Write | String | Specifies if computer proxy settings should be set. Defaults to 'Present'. | `Present`, `Absent` |
+| **Target** | Key | String | Specifies if the proxy settings should be set for the LocalMachine or for the CurrentUser. Defaults to 'LocalMachine'. | `LocalMachine`, `CurrentUser` |
+| **Ensure** | Write | String | Specifies if proxy settings should be set. Defaults to 'Present'. | `Present`, `Absent` |
 | **ConnectionType** | Write | String | Defines if the proxy settings should be configured for default connections, legacy connections or all connections. Defaults to 'All'. | `All`, `Default`, `Legacy` |
 | **EnableAutoDetection** | Write | Boolean | Enable automatic detection of the proxy settings. Defaults to 'False'. | |
 | **EnableAutoConfiguration** | Write | Boolean | Use automatic configuration script for specifying proxy settings. Defaults to 'False'. | |
@@ -17,7 +17,24 @@
 
 ## Description
 
-The resource is used to configure internet proxy settings for a computer.
+The resource is used to configure internet proxy settings for a computer
+(`LocalMachine`) or a user account (`CurrentUser`).
+
+## Target
+
+The `Target` parameter is used to specify whether to configure the proxy
+settings for the machine or for a specific user account.
+
+If the `Target` is set to `CurrentUser` then the proxy settings will be
+configured for the user account that the resource runs under. This is
+usually the account the DSC Local Configuration Manager runs under,
+which is `LocalSystem`.
+
+You can configure the proxy settings on a different user account by
+specifying the `PsDscRunAsCredential` in the resource configuration.
+
+See [this page](https://docs.microsoft.com/en-us/powershell/scripting/dsc/configurations/runasuser)
+for more information.
 
 ## Examples
 
@@ -34,7 +51,7 @@ Configuration ProxySettings_AutoDetectProxy_Config
     {
         ProxySettings AutoDetectProxy
         {
-            IsSingleInstance        = 'Yes'
+            Target                  = 'LocalMachine'
             Ensure                  = 'Present'
             EnableAutoDetection     = $true
             EnableAutoConfiguration = $false
@@ -58,7 +75,7 @@ Configuration ProxySettings_AutoConfigurationProxy_Config
     {
         ProxySettings AutoConfigurationProxy
         {
-            IsSingleInstance        = 'Yes'
+            Target                  = 'LocalMachine'
             Ensure                  = 'Present'
             EnableAutoDetection     = $false
             EnableAutoConfiguration = $true
@@ -85,7 +102,39 @@ Configuration ProxySettings_ManualProxy_Config
     {
         ProxySettings ManualProxy
         {
-            IsSingleInstance        = 'Yes'
+            Target                  = 'LocalMachine'
+            Ensure                  = 'Present'
+            EnableAutoDetection     = $false
+            EnableAutoConfiguration = $false
+            EnableManualProxy       = $true
+            ProxyServer             = 'proxy.contoso.com:8888'
+            ProxyServerExceptions   = 'web1', 'web2'
+            ProxyServerBypassLocal  = $true
+        }
+    }
+}
+```
+
+### Example 4
+
+Sets a user account to use a manually configured proxy server
+with the address 'proxy.contoso.com' on port 8888. Traffic to addresses
+starting with 'web1' or 'web2' or any local addresses will not be sent
+to the proxy.
+
+The user account that the proxy settings are configured for will be the account
+that applies the resource.
+
+```powershell
+Configuration ProxySettings_ManualProxyForCurrentUser_Config
+{
+    Import-DSCResource -ModuleName NetworkingDsc
+
+    Node localhost
+    {
+        ProxySettings ManualProxy
+        {
+            Target                  = 'CurrentUser'
             Ensure                  = 'Present'
             EnableAutoDetection     = $false
             EnableAutoConfiguration = $false
