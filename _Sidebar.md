@@ -1,13 +1,13 @@
-# NetworkingDsc Module
- 
+﻿[Home](Home)
+
+### General
+
 - [DefaultGatewayAddress](DefaultGatewayAddress)
-- [DhcpClient](DhcpClient)
 - [DnsClientGlobalSetting](DnsClientGlobalSetting)
 - [DnsConnectionSuffix](DnsConnectionSuffix)
 - [DnsServerAddress](DnsServerAddress)
 - [Firewall](Firewall)
 - [FirewallProfile](FirewallProfile)
-- [Home](Home)
 - [HostsFile](HostsFile)
 - [IPAddress](IPAddress)
 - [IPAddressOption](IPAddressOption)
@@ -26,9 +26,6 @@
 - [NetworkTeamInterface](NetworkTeamInterface)
 - [ProxySettings](ProxySettings)
 - [Route](Route)
-- [Running-Gulp-based-tests](Running-Gulp-based-tests)
 - [WaitForNetworkTeam](WaitForNetworkTeam)
-- [WeakHostReceive](WeakHostReceive)
-- [WeakHostSend](WeakHostSend)
 - [WinsServerAddress](WinsServerAddress)
 - [WinsSetting](WinsSetting)
