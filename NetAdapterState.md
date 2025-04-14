@@ -1,5 +1,3 @@
-# NetAdapterState
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -52,4 +50,6 @@ Configuration NetAdapterState_Disable_Config
     }
 }
 ```
+
+
 

@@ -1,12 +1,10 @@
-# WaitForNetworkTeam
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Specifies the name of the network team to wait for. | |
-| **RetryIntervalSec** | Write | UInt32 | Specifies the number of seconds to wait for the network team to become available. | |
 | **RetryCount** | Write | UInt32 | The number of times to loop the retry interval while waiting for the network team. | |
+| **RetryIntervalSec** | Write | UInt32 | Specifies the number of seconds to wait for the network team to become available. | |
 
 ## Description
 
@@ -44,4 +42,6 @@ Configuration WaitForNetworkTeam_AddNetworkTeam_Config
     }
 }
 ```
+
+
 

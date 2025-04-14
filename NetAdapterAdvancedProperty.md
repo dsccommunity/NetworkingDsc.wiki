@@ -1,5 +1,3 @@
-# NetAdapterAdvancedProperty
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -99,4 +97,6 @@ Configuration NetAdapterAdvancedProperty_JumboPacket_Config
     }
 }
 ```
+
+
 

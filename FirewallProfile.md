@@ -1,5 +1,3 @@
-# FirewallProfile
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -60,4 +58,6 @@ Configuration FirewallProfile_ConfigurePrivateFirewallProfile_Config
     }
 }
 ```
+
+
 

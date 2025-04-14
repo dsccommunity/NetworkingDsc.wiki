@@ -1,5 +1,3 @@
-# NetAdapterRsc
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -78,4 +76,6 @@ Configuration NetAdapterRsc_DisableRscAll_Config
     }
 }
 ```
+
+
 

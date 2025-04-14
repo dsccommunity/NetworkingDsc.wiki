@@ -1,5 +1,3 @@
-# NetBios
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -52,4 +50,6 @@ Configuration NetBios_DisableNetBios_Config_Wildcard
     }
 }
 ```
+
+
 

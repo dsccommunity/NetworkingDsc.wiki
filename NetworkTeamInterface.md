@@ -1,13 +1,11 @@
-# NetworkTeamInterface
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **Name** | Key | String | Specifies the name of the network team interface to create. | |
 | **TeamName** | Required | String | Specifies the name of the network team on which this particular interface should exist. | |
-| **VlanId** | Write | UInt32 | Specifies VLAN ID to be set on network team interface. | |
 | **Ensure** | Write | String | Specifies if the network team interface should be created or deleted. Defaults to 'Present'. | `Present`, `Absent` |
+| **VlanId** | Write | UInt32 | Specifies VLAN ID to be set on network team interface. | |
 
 ## Description
 
@@ -77,4 +75,6 @@ Configuration NetworkTeamInterface_RemoveInterface_Config
     }
 }
 ```
+
+
 

@@ -1,5 +1,3 @@
-# NetAdapterRss
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -34,4 +32,6 @@ Configuration NetAdapterRss_EnableRss_Config
     }
 }
 ```
+
+
 

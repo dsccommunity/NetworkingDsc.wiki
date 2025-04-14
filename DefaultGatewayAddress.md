@@ -1,11 +1,9 @@
-# DefaultGatewayAddress
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
-| **InterfaceAlias** | Key | String | Alias of the network interface for which the default gateway address is set. | |
 | **AddressFamily** | Key | String | IP address family. | `IPv4`, `IPv6` |
+| **InterfaceAlias** | Key | String | Alias of the network interface for which the default gateway address is set. | |
 | **Address** | Write | String | The desired default gateway address - if not provided default gateway will be removed. | |
 
 ## Description
@@ -57,4 +55,6 @@ Configuration DefaultGatewayAddress_SetDefaultGateway_Config
     }
 }
 ```
+
+
 

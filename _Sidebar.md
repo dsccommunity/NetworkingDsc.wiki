@@ -1,9 +1,11 @@
 ﻿[Home](Home)
 
-### General
+### Resources
 
 - [DefaultGatewayAddress](DefaultGatewayAddress)
 - [DnsClientGlobalSetting](DnsClientGlobalSetting)
+- [DnsClientNrptGlobal](DnsClientNrptGlobal)
+- [DnsClientNrptRule](DnsClientNrptRule)
 - [DnsConnectionSuffix](DnsConnectionSuffix)
 - [DnsServerAddress](DnsServerAddress)
 - [Firewall](Firewall)

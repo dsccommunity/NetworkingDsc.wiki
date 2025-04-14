@@ -1,5 +1,3 @@
-# NetConnectionProfile
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
@@ -57,4 +55,6 @@ Configuration NetConnectionProfile_SetPrivate_Config
     }
 }
 ```
+
+
 

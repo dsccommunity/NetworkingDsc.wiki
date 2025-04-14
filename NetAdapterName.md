@@ -1,20 +1,18 @@
-# NetAdapterName
-
 ## Parameters
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
 | **NewName** | Key | String | Specifies the new name of the network adapter. | |
+| **DriverDescription** | Write | String | This is the driver description of the network adapter. | |
+| **IgnoreMultipleMatchingAdapters** | Write | Boolean | This switch will suppress an error occurring if more than one matching adapter matches the parameters passed. | |
+| **InterfaceDescription** | Write | String | This is the interface description of the network adapter to find. | |
+| **InterfaceGuid** | Write | String | This is the interface GUID of the network adapter to find. | |
+| **InterfaceIndex** | Write | UInt32 | This is the interface index of the network adapter to find. | |
+| **InterfaceNumber** | Write | UInt32 | This is the interface number of the network adapter if more than one are returned by the parameters. | |
+| **MacAddress** | Write | String | This is the MAC address of the network adapter to find. | |
 | **Name** | Write | String | This is the name of the network adapter to find. | |
 | **PhysicalMediaType** | Write | String | This is the media type of the network adapter to find. | |
 | **Status** | Write | String | This is the status of the network adapter to find. | `Up`, `Disconnected`, `Disabled` |
-| **MacAddress** | Write | String | This is the MAC address of the network adapter to find. | |
-| **InterfaceDescription** | Write | String | This is the interface description of the network adapter to find. | |
-| **InterfaceIndex** | Write | UInt32 | This is the interface index of the network adapter to find. | |
-| **InterfaceGuid** | Write | String | This is the interface GUID of the network adapter to find. | |
-| **DriverDescription** | Write | String | This is the driver description of the network adapter. | |
-| **InterfaceNumber** | Write | UInt32 | This is the interface number of the network adapter if more than one are returned by the parameters. | |
-| **IgnoreMultipleMatchingAdapters** | Write | Boolean | This switch will suppress an error occurring if more than one matching adapter matches the parameters passed. | |
 
 ## Description
 
@@ -133,4 +131,6 @@ Configuration NetAdapterName_RenameNetAdapterDriver_Config
     }
 }
 ```
+
+
 
